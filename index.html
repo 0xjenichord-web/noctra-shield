@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noctra Shield Dashboard</title>
+    <style>
+        body { background-color: #0d1117; color: #c9d1d9; font-family: 'Courier New', monospace; margin: 0; padding: 20px; }
+        h1 { color: #58a6ff; text-align: center; border-bottom: 1px solid #30363d; padding-bottom: 10px; }
+        .stats { display: flex; justify-content: space-around; margin: 20px 0; flex-wrap: wrap; }
+        .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 15px; text-align: center; min-width: 120px; margin: 5px; }
+        .card h3 { margin: 0; font-size: 14px; color: #8b949e; }
+        .card p { margin: 5px 0 0; font-size: 20px; font-weight: bold; color: #f85149; }
+        .card.green p { color: #3fb950; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 12px; }
+        th, td { border: 1px solid #30363d; padding: 8px; text-align: left; }
+        th { background: #161b22; color: #58a6ff; }
+        .leak { color: #f85149; font-weight: bold; }
+        a { color: #58a6ff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>🛡️ NOCTRA SHIELD DASHBOARD</h1>
+    
+    <div class="stats">
+        <div class="card">
+            <h3>Total TX Bocor</h3>
+            <p id="totalTx" class="green">0</p>
+        </div>
+        <div class="card">
+            <h3>Total SOL Terbakar</h3>
+            <p id="totalSOL">0</p>
+        </div>
+        <div class="card">
+            <h3>Total USD Terbakar</h3>
+            <p id="totalUSD">$0</p>
+        </div>
+    </div>
+
+    <h2>📋 Log Kebocoran Terbaru</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Waktu</th>
+                <th>Wallet User</th>
+                <th>Kebocoran</th>
+                <th>Signature</th>
+            </tr>
+        </thead>
+        <tbody id="leakTable"></tbody>
+    </table>
+
+    <script>
+        async function loadDashboard() {
+            try {
+                const res = await fetch('/api/leaks');
+                const data = await res.json();
+                
+                const totalSOL = data.reduce((sum, item) => sum + item.leakedSOL, 0);
+                const totalUSD = data.reduce((sum, item) => sum + item.leakedUSD, 0);
+
+                document.getElementById('totalTx').innerText = data.length;
+                document.getElementById('totalSOL').innerText = totalSOL.toFixed(6);
+                document.getElementById('totalUSD').innerText = '$' + totalUSD.toFixed(2);
+
+                const tbody = document.getElementById('leakTable');
+                tbody.innerHTML = '';
+                
+                // Tampilkan 20 data terbaru
+                data.slice().reverse().slice(0, 20).forEach(item => {
+                    const row = `<tr>
+                        <td>${new Date(item.timestamp).toLocaleTimeString()}</td>
+                        <td>${item.user.slice(0, 4)}...${item.user.slice(-4)}</td>
+                        <td class="leak">$${item.leakedUSD.toFixed(2)}</td>
+                        <td><a href="https://solscan.io/tx/${item.signature}" target="_blank">Lihat di Solscan</a></td>
+                    </tr>`;
+                    tbody.innerHTML += row;
+                });
+            } catch (e) {
+                console.error('Gagal load data', e);
+            }
+        }
+        loadDashboard();
+        setInterval(loadDashboard, 5000); // Auto refresh setiap 5 detik
+    </script>
+</body>
+</html>

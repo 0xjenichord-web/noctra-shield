@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noctra Shield Analytics</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { background-color: #0d1117; color: #c9d1d9; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; }
+        h1 { color: #58a6ff; text-align: center; border-bottom: 1px solid #30363d; padding-bottom: 15px; margin-bottom: 25px; letter-spacing: 2px; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-bottom: 30px; }
+        .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+        .card h3 { margin: 0 0 10px 0; font-size: 13px; color: #8b949e; text-transform: uppercase; letter-spacing: 1px; }
+        .card p { margin: 0; font-size: 24px; font-weight: bold; color: #f85149; }
+        .card.green p { color: #3fb950; }
+        .card.blue p { color: #58a6ff; }
+        .chart-container { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 20px; margin-bottom: 30px; height: 300px; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th, td { border-bottom: 1px solid #30363d; padding: 12px; text-align: left; }
+        th { color: #8b949e; font-weight: 600; }
+        .leak-val { color: #f85149; font-weight: bold; }
+        a { color: #58a6ff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .footer { text-align: center; margin-top: 40px; color: #8b949e; font-size: 12px; }
+        
+        /* TOMBOL AKSI */
+        .actions { display: flex; gap: 10px; justify-content: center; margin-bottom: 30px; flex-wrap: wrap; }
+        .btn { background: #238636; color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 14px; display: flex; align-items: center; gap: 5px; }
+        .btn.csv { background: #1f6feb; }
+        .btn:hover { opacity: 0.9; }
+
+        /* CSS KHUSUS UNTUK CETAK PDF (PRINT) */
+        @media print {
+            body { background-color: white; color: black; padding: 10px; }
+            h1, h2, p, th, td { color: black !important; }
+            .card { background: white; border: 1px solid #ccc; box-shadow: none; }
+            .card p { color: #d73a49 !important; }
+            .card.green p { color: #22863a !important; }
+            .card.blue p { color: #0366d6 !important; }
+            .chart-container { background: white; border: 1px solid #ccc; }
+            th { color: black !important; border-bottom: 2px solid black; }
+            td { border-bottom: 1px solid #eee; }
+            .actions, .footer { display: none; } /* Sembunyikan tombol saat print */
+            a { color: #0366d6; text-decoration: underline; }
+        }
+    </style>
+</head>
+<body>
+    <h1>🛡️ NOCTRA SHIELD ANALYTICS</h1>
+    
+    <!-- TOMBOL EXPORT -->
+    <div class="actions">
+        <button class="btn csv" onclick="exportCSV()">📊 Download CSV (Excel)</button>
+        <button class="btn" onclick="window.print()">🖨️ Cetak Laporan PDF</button>
+    </div>
+
+    <div class="stats">
+        <div class="card blue">
+            <h3>Total TX Bocor</h3>
+            <p id="totalTx">0</p>
+        </div>
+        <div class="card">
+            <h3>Total USD Terbakar</h3>
+            <p id="totalUSD">$0</p>
+        </div>
+        <div class="card green">
+            <h3>Rata-rata Kebocoran</h3>
+            <p id="avgLeak">$0</p>
+        </div>
+    </div>
+
+    <h2 style="color: #c9d1d9; font-size: 16px; margin-bottom: 15px;">📈 Akumulasi Kebocoran (Real-Time)</h2>
+    <div class="chart-container">
+        <canvas id="leakChart"></canvas>
+    </div>
+
+    <h2 style="color: #c9d1d9; font-size: 16px; margin-bottom: 15px;">📋 Log Kebocoran Terbaru</h2>
+    <div style="overflow-x: auto;">
+        <table>
+            <thead>
+                <tr>
+                    <th>Waktu</th>
+                    <th>Wallet</th>
+                    <th>Kebocoran (USD)</th>
+                    <th>Bukti Transaksi</th>
+                </tr>
+            </thead>
+            <tbody id="leakTable"></tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        Noctra Shield v4.8 | Laporan On-Chain Analytics | Powered by Solana & Helius RPC
+    </div>
+
+    <script>
+        let chart;
+        let currentData = null; // Simpan data untuk export
+
+        async function loadDashboard() {
+            try {
+                const res = await fetch('/api/data');
+                const data = await res.json();
+                if (data.error) return;
+                currentData = data; // Simpan ke variabel global
+
+                document.getElementById('totalTx').innerText = data.stats.totalTx;
+                document.getElementById('totalUSD').innerText = '$' + data.stats.totalUsd;
+                document.getElementById('avgLeak').innerText = '$' + data.stats.avgLeak;
+
+                const tbody = document.getElementById('leakTable');
+                tbody.innerHTML = '';
+                data.leaks.forEach(item => {
+                    const row = `<tr>
+                        <td>${new Date(item.timestamp).toLocaleString()}</td>
+                        <td style="font-family: monospace;">${item.user}</td>
+                        <td class="leak-val">$${item.leakedUSD.toFixed(4)}</td>
+                        <td><a href="https://solscan.io/tx/${item.signature}" target="_blank">Lihat di Solscan ↗</a></td>
+                    </tr>`;
+                    tbody.innerHTML += row;
+                });
+
+                const ctx = document.getElementById('leakChart').getContext('2d');
+                if (chart) chart.destroy();
+                
+                chart = new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: data.chart.map(d => d.time),
+                        datasets: [{
+                            label: 'Akumulasi USD Terbakar',
+                            data: data.chart.map(d => d.value),
+                            borderColor: '#f85149',
+                            backgroundColor: 'rgba(248, 81, 73, 0.1)',
+                            borderWidth: 2,
+                            fill: true,
+                            tension: 0.4,
+                            pointRadius: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } },
+                        scales: {
+                            x: { display: false },
+                            y: { 
+                                grid: { color: '#30363d' },
+                                ticks: { color: '#8b949e', callback: (val) => '$' + val }
+                            }
+                        }
+                    }
+                });
+            } catch (e) { console.error('Gagal load data', e); }
+        }
+
+        // FUNGSI EXPORT CSV
+        function exportCSV() {
+            if (!currentData || currentData.leaks.length === 0) {
+                alert('Belum ada data untuk diexport!');
+                return;
+            }
+            let csvContent = "data:text/csv;charset=utf-8,";
+            csvContent += "Timestamp,Wallet Address,Leaked USD,Transaction Signature\n";
+            
+            currentData.leaks.forEach(row => {
+                csvContent += `${row.timestamp},${row.user},${row.leakedUSD.toFixed(6)},${row.signature}\n`;
+            });
+
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "noctra_shield_leak_report.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        loadDashboard();
+        setInterval(loadDashboard, 5000); 
+    </script>
+</body>
+</html>

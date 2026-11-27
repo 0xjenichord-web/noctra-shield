@@ -1,0 +1,24 @@
+# Rahasia Pribadi (JANGAN DI-UPLOAD)
+.env
+.env.local
+
+# Data Database Lokal
+leaks.json
+leaks_temp.json
+
+# Folder Sistem Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# File Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
