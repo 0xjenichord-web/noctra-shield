@@ -1,24 +1,20 @@
-# Rahasia Pribadi (JANGAN DI-UPLOAD)
-.env
-.env.local
-
-# Data Database Lokal
+# Data runtime (jangan di-commit)
 leaks.json
-leaks_temp.json
+token_dna.json
+whale_pnl.json
+archive_leaks_*.json
 
-# Folder Sistem Node.js
+# Backup files
+*.broken
+*.backup
+*.bak
+
+# Environment (rahasia!)
+.env
+
+# Node modules
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
-# File Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS Files
+# OS files
 .DS_Store
 Thumbs.db
