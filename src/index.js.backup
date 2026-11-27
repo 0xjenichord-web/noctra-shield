@@ -1,0 +1,254 @@
+const WebSocket = require('ws');
+const https = require('https');
+const fs = require('fs');
+require('dotenv').config();
+
+const HELIUS_API_KEY = process.env.HELIUS_API_KEY;
+const MY_WALLET = process.env.MY_WALLET || '';
+const SMART_WALLETS = process.env.SMART_WALLETS ? process.env.SMART_WALLETS.split(',').map(w => w.trim()) : [];
+const USER_SET_PRICE = parseFloat(process.env.SOL_PRICE);
+const TG_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
+const TG_CHAT_ID = process.env.TELEGRAM_CHAT_ID;
+
+if (!HELIUS_API_KEY || HELIUS_API_KEY === 'your_helius_api_key_here') {
+  console.error('❌ HELIUS_API_KEY tidak ditemukan di .env');
+  process.exit(1);
+}
+
+const WS_URL = `wss://mainnet.helius-rpc.com/?api-key=${HELIUS_API_KEY}`;
+const RPC_URL = `https://mainnet.helius-rpc.com/?api-key=${HELIUS_API_KEY}`;
+const JUPITER_V6 = 'JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4';
+const BASE_FEE_LAMPORTS = 5000;
+const NET_FLOOR = 0.00002;
+const SAMPLE_RATE = 8;
+const FETCH_MS = 1200;
+const MAX_LEAKS = 3000;
+
+// Harga default realistis (Nov 2026)
+let currentSOLPrice = USER_SET_PRICE && !isNaN(USER_SET_PRICE) ? USER_SET_PRICE : 145;
+
+function sendTelegramAlert(message) {
+  if (!TG_TOKEN || !TG_CHAT_ID) return;
+  const data = JSON.stringify({ chat_id: TG_CHAT_ID, text: message, parse_mode: 'HTML' });
+  const req = https.request({ hostname: 'api.telegram.org', path: `/bot${TG_TOKEN}/sendMessage`, method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Content-Length': data.length } }, () => {});
+  req.on('error', () => {}); req.write(data); req.end();
+}
+
+let globalFailedCount = 0, swapSeen = 0, txCount = 0, myTxCount = 0, myTotalLeaked = 0, reconnectDelay = 1000;
+let lastFailedFetchTime = 0, lastSuccessFetchTime = 0;
+const failedTokenTracker = new Map();
+const failedWalletQuickCount = new Map();
+const processedSignatures = new Set();
+const FAILED_FETCH_THROTTLE_MS = 3000, HONEYPOT_THRESHOLD = 15, BOT_QUICK_THRESHOLD = 8;
+
+function parseErrorReason(err) {
+  if (!err) return 'Unknown';
+  try {
+    if (err.InstructionError) {
+      const [idx, inner] = err.InstructionError;
+      if (inner && inner.Custom) {
+        const code = inner.Custom;
+        if (code === 6001 || code === 6006) return 'Slippage Exceeded';
+        if (code === 6005) return 'Insufficient Amount Out';
+        if (code === 6000) return 'Invalid Input';
+        if (code === 6024) return 'Price Impact Too High';
+        if (code === 6042) return 'Swap Route Failed';
+        if (code === 1) return 'Insufficient Funds';
+        return `Custom #${code}`;
+      }
+      return `Instruction Error #${idx}`;
+    }
+    return JSON.stringify(err).slice(0, 80);
+  } catch (e) { return 'Parse Error'; }
+}
+
+function trackFailedToken(mintAddress, wallet, reason) {
+  if (!mintAddress || mintAddress.length < 30) return;
+  const now = Date.now();
+  if (!failedTokenTracker.has(mintAddress)) failedTokenTracker.set(mintAddress, { wallets: new Set(), lastFail: now, reason });
+  const d = failedTokenTracker.get(mintAddress);
+  d.wallets.add(wallet); d.lastFail = now; d.reason = reason;
+  if (d.wallets.size === HONEYPOT_THRESHOLD) {
+    console.log(`\n🚨🚨 HONEYPOT! 🪤 ${mintAddress.slice(0,8)}... | ${d.wallets.size} wallet gagal | ${reason}`);
+    sendTelegramAlert(`🚨🚨 <b>HONEYPOT!</b>\n🪤 <code>${mintAddress}</code>\n👥 ${d.wallets.size} wallet gagal\n❌ ${reason}`);
+  }
+}
+
+function quickTrackWallet(wallet) {
+  const now = Date.now();
+  if (!failedWalletQuickCount.has(wallet)) failedWalletQuickCount.set(wallet, []);
+  const arr = failedWalletQuickCount.get(wallet); arr.push(now);
+  while (arr.length && arr[0] < now - 60000) arr.shift();
+  if (arr.length === BOT_QUICK_THRESHOLD) console.log(`🤖 BOT! 👤 ${wallet.slice(0,6)}... | 8+ TX GAGAL/menit`);
+}
+
+async function fetchJSON(url) {
+  return new Promise((resolve, reject) => {
+    const u = new URL(url);
+    const req = https.request({ hostname: u.hostname, path: u.pathname + u.search, method: 'GET', timeout: 8000 }, (res) => {
+      let b = ''; res.on('data', c => b += c); res.on('end', () => { if (!b) reject(new Error('Kosong')); else try { resolve(JSON.parse(b)); } catch (e) { reject(e); } });
+    });
+    req.on('error', reject); req.on('timeout', () => { req.destroy(); reject(new Error('Timeout')); }); req.end();
+  });
+}
+
+async function fetchSOLPrice() {
+  const apis = [
+    { url: 'https://api.jup.ag/price/v2?ids=So11111111111111111111111111111111111111112', parse: r => r.data?.['So11111111111111111111111111111111111111112']?.price },
+    { url: 'https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd', parse: r => r.solana?.usd },
+    { url: 'https://api.coincap.io/v2/assets/solana', parse: r => r.data?.priceUsd }
+  ];
+  for (const a of apis) {
+    try {
+      const r = await fetchJSON(a.url);
+      const p = parseFloat(a.parse(r));
+      // VALIDASI: harga harus realistis ($100-$300 untuk Nov 2026)
+      if (!isNaN(p) && p >= 100 && p <= 300) {
+        if (Math.abs(p - currentSOLPrice) / currentSOLPrice > 0.01) {
+          console.log(`💰 Harga SOL update: $${p.toFixed(2)} (dari ${a.url.split('/')[2]})`);
+        }
+        currentSOLPrice = p;
+        return;
+      }
+    } catch (e) {}
+  }
+}
+
+async function rpcCall(method, params, retries = 3) {
+  for (let i = 0; i < retries; i++) {
+    try {
+      return await new Promise((resolve, reject) => {
+        const u = new URL(RPC_URL); const data = JSON.stringify({ jsonrpc: '2.0', id: 1, method, params });
+        const req = https.request({ hostname: u.hostname, path: u.pathname + u.search, method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Content-Length': data.length }, timeout: 10000 }, (res) => {
+          let b = ''; res.on('data', c => b += c); res.on('end', () => { if (!b) return reject(new Error('Kosong')); try { const j = JSON.parse(b); j.error ? reject(new Error(j.error.message)) : resolve(j.result); } catch (e) { reject(e); } });
+        });
+        req.on('error', reject); req.on('timeout', () => { req.destroy(); reject(new Error('Timeout')); }); req.write(data); req.end();
+      });
+    } catch (e) { if (i === retries - 1) return null; await new Promise(r => setTimeout(r, 1000 * (i + 1))); }
+  }
+}
+async function getTransaction(sig) { return await rpcCall('getTransaction', [sig, { encoding: 'json', maxSupportedTransactionVersion: 1 }]); }
+
+function extractAccounts(tx) {
+  const m = tx?.transaction?.message; if (!m) return [];
+  if (Array.isArray(m.accountKeys) && typeof m.accountKeys[0] === 'object') return m.accountKeys.map(a => a.pubkey);
+  return Array.isArray(m.accountKeys) ? m.accountKeys : [];
+}
+function extractTokenChangesForWallet(tx, target) {
+  const pre = tx?.meta?.preTokenBalances || [], post = tx?.meta?.postTokenBalances || [], out = [];
+  for (const p of post) {
+    if (p.owner !== target) continue;
+    const q = pre.find(x => x.accountIndex === p.accountIndex && x.mint === p.mint);
+    const diff = BigInt(p.uiTokenAmount?.amount || '0') - BigInt(q?.uiTokenAmount?.amount || '0');
+    if (diff !== 0n) { const dec = p.uiTokenAmount?.decimals || 0; out.push({ mint: p.mint, change: Number(diff) / Math.pow(10, dec) }); }
+  }
+  return out;
+}
+
+function saveLeakSafely(leakData) {
+  try {
+    let arr = [];
+    if (fs.existsSync('leaks.json')) { const raw = fs.readFileSync('leaks.json', 'utf8'); if (raw.trim()) arr = JSON.parse(raw); }
+    arr.push(leakData);
+    if (arr.length > MAX_LEAKS) arr = arr.slice(-MAX_LEAKS);
+    fs.writeFileSync('leaks_temp.json', JSON.stringify(arr, null, 2));
+    fs.renameSync('leaks_temp.json', 'leaks.json');
+  } catch (e) { console.error('⚠️ save:', e.message); }
+}
+
+process.on('SIGINT', () => {
+  console.log(`\n\n🛑 Stop. TX sukses: ${txCount} | TX gagal: ${globalFailedCount}`);
+  process.exit(0);
+});
+
+function connectShield() {
+  console.log('🛡️ Noctra Shield v4.9.2 (Price Validation Fix)');
+  console.log(`💰 SOL: $${currentSOLPrice.toFixed(2)} | 👤 ${MY_WALLET ? MY_WALLET.slice(0,6)+'...' : '-'} | 🕵️ ${SMART_WALLETS.length} whale | 📱 TG: ${TG_TOKEN ? 'ON' : 'OFF'}`);
+  const ws = new WebSocket(WS_URL);
+  ws.on('open', () => {
+    console.log('✅ Terhubung.\n'); reconnectDelay = 1000;
+    ws.send(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'logsSubscribe', params: [{ mentions: [JUPITER_V6] }, { commitment: 'confirmed' }] }));
+    if (SMART_WALLETS.length) ws.send(JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'logsSubscribe', params: [{ mentions: SMART_WALLETS }, { commitment: 'confirmed' }] }));
+    if (MY_WALLET) ws.send(JSON.stringify({ jsonrpc: '2.0', id: 3, method: 'logsSubscribe', params: [{ mentions: [MY_WALLET] }, { commitment: 'confirmed' }] }));
+  });
+
+  ws.on('message', async (data) => {
+    const msg = JSON.parse(data.toString());
+    if (!msg.method || msg.method !== 'logsNotification') return;
+    const logs = msg.params.result.value;
+
+    if (logs.err) {
+      if (processedSignatures.has(logs.signature)) return;
+      processedSignatures.add(logs.signature);
+      globalFailedCount++;
+      const lt = logs.logs ? logs.logs.join(' ') : '';
+      const wm = lt.match(/([1-9A-HJ-NP-Za-km-z]{32,44})/); if (wm) quickTrackWallet(wm[1]);
+      const now = Date.now();
+      if (now - lastFailedFetchTime > FAILED_FETCH_THROTTLE_MS) {
+        lastFailedFetchTime = now;
+        const tx = await getTransaction(logs.signature);
+        if (tx) {
+          const acc = extractAccounts(tx); const wallet = acc[0] || 'Unknown'; const reason = parseErrorReason(logs.err);
+          console.log(`🗑️ GAGAL [${globalFailedCount}] ${wallet.slice(0,6)}... | ${reason}`);
+          const known = [JUPITER_V6, 'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA', 'ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL'];
+          acc.filter(a => a.length >= 32 && a.length <= 44).forEach(m => { if (!known.includes(m) && m !== wallet) trackFailedToken(m, wallet, reason); });
+        }
+      }
+      return;
+    }
+
+    if (processedSignatures.has(logs.signature)) return;
+    const isSwap = logs.logs.some(l => l.includes('Instruction: Swap') || l.includes('Instruction: Route'));
+    if (!isSwap) return;
+    swapSeen++;
+    const mine = msg.id === 3, smart = msg.id === 2;
+    const want = mine || smart || (swapSeen % SAMPLE_RATE === 0);
+    if (!want) return;
+    const now = Date.now();
+    if (now - lastSuccessFetchTime < FETCH_MS && !(mine || smart)) return;
+    lastSuccessFetchTime = now;
+    const tx = await getTransaction(logs.signature);
+    if (!tx) return;
+    processedSignatures.add(logs.signature);
+    txCount++;
+
+    const acc = extractAccounts(tx); const wallet = acc[0] || 'Unknown';
+    const fee = tx.meta?.fee || 0;
+    const leakedSOL = Math.max(0, fee - BASE_FEE_LAMPORTS) / 1e9;
+    const leakedUSD = leakedSOL * currentSOLPrice;
+    const tc = extractTokenChangesForWallet(tx, wallet);
+    const inT = tc.find(c => c.change < 0), outT = tc.find(c => c.change > 0);
+    if (inT && outT && inT.mint === outT.mint) return;
+
+    if (wallet === MY_WALLET) {
+      myTxCount++; myTotalLeaked += leakedSOL;
+      console.log(`\n🔴 [WALLET KAMU] #${myTxCount} | Fee ${(fee/1e9).toFixed(6)} SOL`);
+      if (inT && outT) console.log(`💱 ${Math.abs(inT.change).toFixed(2)} ${inT.mint.slice(0,4)} ➡️ ${outT.change.toFixed(2)} ${outT.mint.slice(0,4)}`);
+      if (leakedSOL > 0.00001) {
+        console.log(`⚠️ Bocor ${leakedSOL.toFixed(6)} SOL ($${leakedUSD.toFixed(2)})`);
+        saveLeakSafely({ timestamp: new Date().toISOString(), signature: logs.signature, user: wallet, leakedSOL, leakedUSD, slot: tx.slot });
+        if (leakedUSD > 0.5) sendTelegramAlert(`⚠️ <b>Wallet bocor!</b> ${leakedSOL.toFixed(6)} SOL ($${leakedUSD.toFixed(2)})\n🔗 solscan.io/tx/${logs.signature}`);
+      } else console.log('✅ Fee normal.');
+      console.log('----');
+      return;
+    }
+
+    if (SMART_WALLETS.includes(wallet) && inT && outT) {
+      console.log(`\n🚨 WHALE! ${wallet.slice(0,6)}... | JUAL ${Math.abs(inT.change).toFixed(2)} ${inT.mint.slice(0,6)} ➡️ BELI ${outT.change.toFixed(2)} ${outT.mint.slice(0,6)}`);
+      sendTelegramAlert(`🐋 <b>SMART MONEY!</b>\n<code>${wallet}</code>\nJUAL ${Math.abs(inT.change).toFixed(2)} ${inT.mint.slice(0,8)}\nBELI ${outT.change.toFixed(2)} ${outT.mint.slice(0,8)}\n🔗 solscan.io/tx/${logs.signature}`);
+    }
+
+    if (leakedSOL > NET_FLOOR) {
+      saveLeakSafely({ timestamp: new Date().toISOString(), signature: logs.signature, user: wallet, leakedSOL, leakedUSD, slot: tx.slot });
+      console.log(`🔥 NETWORK LEAK ${wallet.slice(0,6)}... | ${leakedSOL.toFixed(6)} SOL ($${leakedUSD.toFixed(3)})`);
+    }
+  });
+
+  ws.on('error', e => console.error('❌ WS:', e.message));
+  ws.on('close', () => { console.log(`⚠️ Putus. Reconnect ${reconnectDelay/1000}s...`); setTimeout(connectShield, reconnectDelay); reconnectDelay = Math.min(reconnectDelay * 2, 30000); });
+}
+
+async function init() { await fetchSOLPrice(); setInterval(fetchSOLPrice, 5*60*1000); connectShield(); }
+init();

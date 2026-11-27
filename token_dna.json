@@ -1,0 +1,1458 @@
+{
+  "So11111111111111111111111111111111111111112": {
+    "mint": "So11111111111111111111111111111111111111112",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:25:21.922Z"
+  },
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:25:22.097Z"
+  },
+  "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:25:22.275Z"
+  },
+  "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": {
+    "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:29:37.242Z"
+  },
+  "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": {
+    "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:29:47.782Z"
+  },
+  "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT": {
+    "mint": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+    "decimals": 9,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T13:30:21.280Z"
+  },
+  "ESTKGW9yTRXJCBA6s6ZCogjfxZGgLajuseZBAEkApump": {
+    "mint": "ESTKGW9yTRXJCBA6s6ZCogjfxZGgLajuseZBAEkApump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:30:51.618Z"
+  },
+  "Fyhpv64QLTYaFeQ9yy6YxxGY53edRPHCq4RRkTBapump": {
+    "mint": "Fyhpv64QLTYaFeQ9yy6YxxGY53edRPHCq4RRkTBapump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:31:16.282Z"
+  },
+  "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump": {
+    "mint": "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:31:49.579Z"
+  },
+  "jU2b8LBdZFkrhMLQYTwBbbnodX6z3B6Byw18oe2ihs8": {
+    "mint": "jU2b8LBdZFkrhMLQYTwBbbnodX6z3B6Byw18oe2ihs8",
+    "decimals": 0,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T13:31:57.674Z"
+  },
+  "ShitJuMfPKCQU7LedLERFYapDta7CCdKExPWX2gETRH": {
+    "mint": "ShitJuMfPKCQU7LedLERFYapDta7CCdKExPWX2gETRH",
+    "decimals": 3,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:32:00.617Z"
+  },
+  "42uiGgChB5gn1817XmAytoo6hR96WsSXCA3MipCipump": {
+    "mint": "42uiGgChB5gn1817XmAytoo6hR96WsSXCA3MipCipump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:32:13.019Z"
+  },
+  "Ahc2DBPw4kyooS2D4XHdFmybbUmP1PR2vJs1gKVipump": {
+    "mint": "Ahc2DBPw4kyooS2D4XHdFmybbUmP1PR2vJs1gKVipump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:32:28.733Z"
+  },
+  "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc": {
+    "mint": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:32:33.753Z"
+  },
+  "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump": {
+    "mint": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:33:35.355Z"
+  },
+  "FthK5dFbwpY2mS191pAko13XDtJzw1KKTK8ktREqpump": {
+    "mint": "FthK5dFbwpY2mS191pAko13XDtJzw1KKTK8ktREqpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:35:22.127Z"
+  },
+  "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump": {
+    "mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:35:49.983Z"
+  },
+  "3jAB5ksB13Kgm2Q39NU6d2USUxBy2f9LaTvyay6Gpump": {
+    "mint": "3jAB5ksB13Kgm2Q39NU6d2USUxBy2f9LaTvyay6Gpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:36:01.645Z"
+  },
+  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": {
+    "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:36:28.649Z"
+  },
+  "8wbxHYCKbGimALpDvNkxcvzGm1tAG4GN69Jzfejtpump": {
+    "mint": "8wbxHYCKbGimALpDvNkxcvzGm1tAG4GN69Jzfejtpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:36:44.220Z"
+  },
+  "F5sXLrvCZwyXF4R3hhLfA2xVZDv4oJYQw83MWgDW4VLC": {
+    "mint": "F5sXLrvCZwyXF4R3hhLfA2xVZDv4oJYQw83MWgDW4VLC",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:36:47.621Z"
+  },
+  "6wCYEZEBFQC7CHndo7p7KejyM4oGgi5E1Ya1e9eQpump": {
+    "mint": "6wCYEZEBFQC7CHndo7p7KejyM4oGgi5E1Ya1e9eQpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:36:55.779Z"
+  },
+  "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe": {
+    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:37:00.146Z"
+  },
+  "DwQgXTe98WQHkM6n7htVLYdk2pBpE5amPF1cBNbE3yhh": {
+    "mint": "DwQgXTe98WQHkM6n7htVLYdk2pBpE5amPF1cBNbE3yhh",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:37:59.183Z"
+  },
+  "F2JLbzaA8tavGNpJSYGinXth3JEB8xrPXDwJ78sTpump": {
+    "mint": "F2JLbzaA8tavGNpJSYGinXth3JEB8xrPXDwJ78sTpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:38:12.418Z"
+  },
+  "8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS": {
+    "mint": "8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:44:02.056Z"
+  },
+  "x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp": {
+    "mint": "x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp",
+    "decimals": 4,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:44:05.880Z"
+  },
+  "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta": {
+    "mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T13:44:17.062Z"
+  },
+  "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy": {
+    "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+    "decimals": 9,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:44:20.462Z"
+  },
+  "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": {
+    "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:44:21.742Z"
+  },
+  "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": {
+    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:44:40.438Z"
+  },
+  "5xrT8y2KU2YwzipwCMNxxTc8KAGQd4wjtGTc2WyJJCMh": {
+    "mint": "5xrT8y2KU2YwzipwCMNxxTc8KAGQd4wjtGTc2WyJJCMh",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:45:15.019Z"
+  },
+  "5eY4xutzPiVF4FaPReotr3EP1Pr9FuRgbnwQUbeupump": {
+    "mint": "5eY4xutzPiVF4FaPReotr3EP1Pr9FuRgbnwQUbeupump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:45:20.377Z"
+  },
+  "AivxApTSfGTe65updyaeiPwvN5ZGFSxkZVhYcr1Gpump": {
+    "mint": "AivxApTSfGTe65updyaeiPwvN5ZGFSxkZVhYcr1Gpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:45:38.339Z"
+  },
+  "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": {
+    "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:46:06.361Z"
+  },
+  "8PPvLhAjoHZXaNZyhvEKzju193NfCdANncYWeEHDmeJq": {
+    "mint": "8PPvLhAjoHZXaNZyhvEKzju193NfCdANncYWeEHDmeJq",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:46:45.634Z"
+  },
+  "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg": {
+    "mint": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:46:53.641Z"
+  },
+  "9cmXfuC26anZtH9AUWVzpUxU1UJ7PPogYxftYTepump": {
+    "mint": "9cmXfuC26anZtH9AUWVzpUxU1UJ7PPogYxftYTepump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:46:56.333Z"
+  },
+  "CqpUBhhSxHsXbq6AGPKnbxDpWgECUXAVy3BCrwhGpump": {
+    "mint": "CqpUBhhSxHsXbq6AGPKnbxDpWgECUXAVy3BCrwhGpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:47:07.698Z"
+  },
+  "EpVHyKK8oxcLmp2C2NhAos1oDxgBNriw3wSLSozYpump": {
+    "mint": "EpVHyKK8oxcLmp2C2NhAos1oDxgBNriw3wSLSozYpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:47:11.119Z"
+  },
+  "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": {
+    "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:47:49.733Z"
+  },
+  "3MeLekwiKucXKnn7Y51kddFKT9GdNCffqtcMQES2perp": {
+    "mint": "3MeLekwiKucXKnn7Y51kddFKT9GdNCffqtcMQES2perp",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:48:04.595Z"
+  },
+  "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": {
+    "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:48:21.613Z"
+  },
+  "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP": {
+    "mint": "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:52:00.238Z"
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:52:02.778Z"
+  },
+  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T13:52:08.834Z"
+  },
+  "3Lec18q7nPM62LQwqXG2ddiBTDrFCiNw1NEA1ehBZPgB": {
+    "mint": "3Lec18q7nPM62LQwqXG2ddiBTDrFCiNw1NEA1ehBZPgB",
+    "decimals": 1,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:52:09.318Z"
+  },
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:52:37.186Z"
+  },
+  "133DTrpzCVi3sPjFfNo4ZJYGnRRUVZ7P4cnTyRFrf2h2": {
+    "mint": "133DTrpzCVi3sPjFfNo4ZJYGnRRUVZ7P4cnTyRFrf2h2",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:53:26.506Z"
+  },
+  "7krcanNAgHuundojTSTLT3bhMuCeptH5TByChuxLpump": {
+    "mint": "7krcanNAgHuundojTSTLT3bhMuCeptH5TByChuxLpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:53:36.213Z"
+  },
+  "3ddF3Fs6BtFGhB72RR9Q8QXPCHAYipfSYuH2CD2gpump": {
+    "mint": "3ddF3Fs6BtFGhB72RR9Q8QXPCHAYipfSYuH2CD2gpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:53:55.124Z"
+  },
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
+    "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:54:07.614Z"
+  },
+  "4Ye6Y6Vaic8cyPdfW2f9PcLhXkysBtSmV84G8X7spump": {
+    "mint": "4Ye6Y6Vaic8cyPdfW2f9PcLhXkysBtSmV84G8X7spump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:54:40.921Z"
+  },
+  "6pRwreRTz3ffZyYZsgu7eNo3cS19rgLjYgz5hqRwpump": {
+    "mint": "6pRwreRTz3ffZyYZsgu7eNo3cS19rgLjYgz5hqRwpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:54:45.573Z"
+  },
+  "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": {
+    "mint": "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:55:03.568Z"
+  },
+  "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1": {
+    "mint": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:55:23.011Z"
+  },
+  "95wyMh1dDXUsHet9mfmjPjdaszRKoW8GDPcj3RxmoLQH": {
+    "mint": "95wyMh1dDXUsHet9mfmjPjdaszRKoW8GDPcj3RxmoLQH",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:55:26.958Z"
+  },
+  "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor": {
+    "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:55:39.095Z"
+  },
+  "4gekdrLHoMtP2Qo9QHxM4Z8BDB9TibHKFEMkbMbMMTAb": {
+    "mint": "4gekdrLHoMtP2Qo9QHxM4Z8BDB9TibHKFEMkbMbMMTAb",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:55:45.546Z"
+  },
+  "Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump": {
+    "mint": "Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:56:50.810Z"
+  },
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
+    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:56:58.978Z"
+  },
+  "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY": {
+    "mint": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:57:08.201Z"
+  },
+  "1PPQkxYy2wUvKkUXMnDkiDrqx5Hfp2nbDju11cvHeFW": {
+    "mint": "1PPQkxYy2wUvKkUXMnDkiDrqx5Hfp2nbDju11cvHeFW",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:57:21.975Z"
+  },
+  "HZ3v1udvxPbZoi93y9NDNmYDdbn5H8sXxJRNTDagpump": {
+    "mint": "HZ3v1udvxPbZoi93y9NDNmYDdbn5H8sXxJRNTDagpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:57:38.899Z"
+  },
+  "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": {
+    "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T13:57:40.411Z"
+  },
+  "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump": {
+    "mint": "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:57:57.169Z"
+  },
+  "BacTEhL3FyoQHVGgrMNSsK36dXaabB1huKQhi6C3V8Dy": {
+    "mint": "BacTEhL3FyoQHVGgrMNSsK36dXaabB1huKQhi6C3V8Dy",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:58:05.139Z"
+  },
+  "DG2EJSEtPBge5F7zBCTZG78p27LTCiq8tUkJ39qupump": {
+    "mint": "DG2EJSEtPBge5F7zBCTZG78p27LTCiq8tUkJ39qupump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:58:08.864Z"
+  },
+  "597MKYf4ukK2eyHPAqp4DhkmuUNcBh287WhjeZUgpump": {
+    "mint": "597MKYf4ukK2eyHPAqp4DhkmuUNcBh287WhjeZUgpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:58:23.573Z"
+  },
+  "FJbyUWahiRMtLnExTDJ1HzhKHjJzMTbZJL27S2NVpump": {
+    "mint": "FJbyUWahiRMtLnExTDJ1HzhKHjJzMTbZJL27S2NVpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T13:59:30.176Z"
+  },
+  "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T14:00:09.608Z"
+  },
+  "J9eBkCb4UtquAMQqB6duwBmR99fFSMoTnDcaMB9Wpump": {
+    "mint": "J9eBkCb4UtquAMQqB6duwBmR99fFSMoTnDcaMB9Wpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:00:11.371Z"
+  },
+  "HumnSXPx9hriedrgVeubVH4iSuUc3wRVjf91HJUvuhxL": {
+    "mint": "HumnSXPx9hriedrgVeubVH4iSuUc3wRVjf91HJUvuhxL",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:01:04.352Z"
+  },
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:01:17.772Z"
+  },
+  "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": {
+    "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:01:20.767Z"
+  },
+  "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": {
+    "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:01:42.786Z"
+  },
+  "zj1jpp7QMveWHLs61vL9KMZf254KvW7j4AAmBF8ry2k": {
+    "mint": "zj1jpp7QMveWHLs61vL9KMZf254KvW7j4AAmBF8ry2k",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:01:44.927Z"
+  },
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+    "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:03:03.378Z"
+  },
+  "CZEB3WNZuF2Yz1z2H81RcCk8T7fsw82KB33zqamASVsg": {
+    "mint": "CZEB3WNZuF2Yz1z2H81RcCk8T7fsw82KB33zqamASVsg",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:03:14.873Z"
+  },
+  "6G2Wnpxj8jswhwUqbLydeMCd1VNTD3JUBGf5Txqopump": {
+    "mint": "6G2Wnpxj8jswhwUqbLydeMCd1VNTD3JUBGf5Txqopump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:03:39.070Z"
+  },
+  "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": {
+    "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:03:56.683Z"
+  },
+  "5hUmUo3FaGfyRazWdZFehCcRA6hf9CzDGSMrUGCburZ": {
+    "mint": "5hUmUo3FaGfyRazWdZFehCcRA6hf9CzDGSMrUGCburZ",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:04:38.824Z"
+  },
+  "G6AvXKFpcjkX9x5YQGS2kDUN4H8wDpn92vsXS2zWpump": {
+    "mint": "G6AvXKFpcjkX9x5YQGS2kDUN4H8wDpn92vsXS2zWpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:04:56.752Z"
+  },
+  "5zpFmDhjE9NLP2w5wjnVQs3g5sg7M2bihnV7pi6vudAR": {
+    "mint": "5zpFmDhjE9NLP2w5wjnVQs3g5sg7M2bihnV7pi6vudAR",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:06:06.004Z"
+  },
+  "6ZwFcv37SqSesifRhsoHe1jXZvD9MyCUyBBYUhd7pump": {
+    "mint": "6ZwFcv37SqSesifRhsoHe1jXZvD9MyCUyBBYUhd7pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:06:29.767Z"
+  },
+  "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo": {
+    "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:06:40.406Z"
+  },
+  "5J7R3b8ijjbsUxhvNX3oZ3PXixwvQz8N6R8VW1C8P5Nm": {
+    "mint": "5J7R3b8ijjbsUxhvNX3oZ3PXixwvQz8N6R8VW1C8P5Nm",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:07:02.995Z"
+  },
+  "HQYLt1Ne2xQdknmZjbnTffSKFYX2ZHCkBG3WBJQYpump": {
+    "mint": "HQYLt1Ne2xQdknmZjbnTffSKFYX2ZHCkBG3WBJQYpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:07:16.507Z"
+  },
+  "2Ykurvb1oNKZTGAuRcpENXoQNnTM9hd96yQ7SrWvv1YD": {
+    "mint": "2Ykurvb1oNKZTGAuRcpENXoQNnTM9hd96yQ7SrWvv1YD",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:07:28.119Z"
+  },
+  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:07:37.419Z"
+  },
+  "7GdpaeSzvkx1a78rRkU11KstM1x8naMmMmmpWQnQSEAS": {
+    "mint": "7GdpaeSzvkx1a78rRkU11KstM1x8naMmMmmpWQnQSEAS",
+    "decimals": 8,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:07:41.749Z"
+  },
+  "6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump": {
+    "mint": "6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:08:47.194Z"
+  },
+  "9WLkGszniwQjErPAYgwso71SbnJdz4p7HvEoWjNCpump": {
+    "mint": "9WLkGszniwQjErPAYgwso71SbnJdz4p7HvEoWjNCpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:09:21.768Z"
+  },
+  "FmtdGsPnve5A9Z6DBaH4fHU3Cytvf6Hyru2iYH6dpump": {
+    "mint": "FmtdGsPnve5A9Z6DBaH4fHU3Cytvf6Hyru2iYH6dpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:09:55.639Z"
+  },
+  "GtKBrAWJTyCHjajEQurMePPcs41TQKLzwbFdXSujpump": {
+    "mint": "GtKBrAWJTyCHjajEQurMePPcs41TQKLzwbFdXSujpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:10:22.264Z"
+  },
+  "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump": {
+    "mint": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:10:39.151Z"
+  },
+  "39r9oB4LajkfzRQgNx9YPhQoiRZBudfCrgA3vXYqpump": {
+    "mint": "39r9oB4LajkfzRQgNx9YPhQoiRZBudfCrgA3vXYqpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:10:46.193Z"
+  },
+  "4DKJG6gz2MZAdU8FLv8nG4cELfJkSY8C4ZiS5DZ1pump": {
+    "mint": "4DKJG6gz2MZAdU8FLv8nG4cELfJkSY8C4ZiS5DZ1pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:11:08.004Z"
+  },
+  "EAwy6NvfmDZARtMhDsxQnHFF1XDTVirFyZ9CM45Mpump": {
+    "mint": "EAwy6NvfmDZARtMhDsxQnHFF1XDTVirFyZ9CM45Mpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:11:16.434Z"
+  },
+  "J25aXtTx91Eg3MNe6P2bP4Qyvu7yYDeEFmRyw3UTpump": {
+    "mint": "J25aXtTx91Eg3MNe6P2bP4Qyvu7yYDeEFmRyw3UTpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:11:39.942Z"
+  },
+  "gReut5zWWqXMYz5vSExcuDT56U1u1MTXsC7u3oqpump": {
+    "mint": "gReut5zWWqXMYz5vSExcuDT56U1u1MTXsC7u3oqpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:12:08.143Z"
+  },
+  "4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump": {
+    "mint": "4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:12:12.408Z"
+  },
+  "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": {
+    "mint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+    "decimals": 9,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T14:12:21.594Z"
+  },
+  "6sXzcNzDk8x4Atcee6vv25iw5bLyg8mLJRtVhwM8Kgan": {
+    "mint": "6sXzcNzDk8x4Atcee6vv25iw5bLyg8mLJRtVhwM8Kgan",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:13:25.481Z"
+  },
+  "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": {
+    "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:13:34.159Z"
+  },
+  "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": {
+    "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:13:37.196Z"
+  },
+  "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": {
+    "mint": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:14:05.285Z"
+  },
+  "pErp4F6HFJkZeEBq23DY8LKv2zcQLuR3SEd21cSFt7F": {
+    "mint": "pErp4F6HFJkZeEBq23DY8LKv2zcQLuR3SEd21cSFt7F",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:14:21.964Z"
+  },
+  "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": {
+    "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:14:34.051Z"
+  },
+  "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD": {
+    "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:15:10.318Z"
+  },
+  "7mEhH5gsuwPeBC9n9C2XQJdXinWhKGfNhrt4r8db47Cn": {
+    "mint": "7mEhH5gsuwPeBC9n9C2XQJdXinWhKGfNhrt4r8db47Cn",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:17:33.578Z"
+  },
+  "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF": {
+    "mint": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:18:35.790Z"
+  },
+  "TiMSdJrkVwUpeEWJpuqRvHt4wVS7uH77LbNPGGVJXNw": {
+    "mint": "TiMSdJrkVwUpeEWJpuqRvHt4wVS7uH77LbNPGGVJXNw",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:18:58.992Z"
+  },
+  "DMyzQaECcUJJvuYe9A6UCWUxCqFdNj2rDRTSRyqxpump": {
+    "mint": "DMyzQaECcUJJvuYe9A6UCWUxCqFdNj2rDRTSRyqxpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:19:22.336Z"
+  },
+  "FZ9BqVmfANPMMD6DogBmkn9uXBPqivNhr1Gu1awGgprS": {
+    "mint": "FZ9BqVmfANPMMD6DogBmkn9uXBPqivNhr1Gu1awGgprS",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:19:25.997Z"
+  },
+  "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump": {
+    "mint": "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:19:48.713Z"
+  },
+  "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": {
+    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:20:06.471Z"
+  },
+  "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ": {
+    "mint": "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:20:27.163Z"
+  },
+  "85YFYV7LA3tmcReXpgNKYmsCTUAn6VtDWAZxQt2SXD7X": {
+    "mint": "85YFYV7LA3tmcReXpgNKYmsCTUAn6VtDWAZxQt2SXD7X",
+    "decimals": 0,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T14:20:29.171Z"
+  },
+  "CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump": {
+    "mint": "CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:20:56.691Z"
+  },
+  "6rdrHFPsHL1kif7uorfAa91GrCYJcXPaG2tz1jDtpump": {
+    "mint": "6rdrHFPsHL1kif7uorfAa91GrCYJcXPaG2tz1jDtpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:21:14.060Z"
+  },
+  "F5LxbqJxAMrvfxLbqPckErmqNyiPzDJMUXnX8vrhpump": {
+    "mint": "F5LxbqJxAMrvfxLbqPckErmqNyiPzDJMUXnX8vrhpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:21:21.707Z"
+  },
+  "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump": {
+    "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:21:49.260Z"
+  },
+  "TELLbUhH3mroXH5xtgGorT7eeFaVfzAiJkwQTbMvuWc": {
+    "mint": "TELLbUhH3mroXH5xtgGorT7eeFaVfzAiJkwQTbMvuWc",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:22:47.261Z"
+  },
+  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
+    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:23:25.858Z"
+  },
+  "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
+    "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:23:35.397Z"
+  },
+  "GQ9Gs1gv4pabbeggG1ivthzQtP1pyGwUL2KtkoJgpump": {
+    "mint": "GQ9Gs1gv4pabbeggG1ivthzQtP1pyGwUL2KtkoJgpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:24:30.508Z"
+  },
+  "9xSSXKi8SJ9oDPdHNfci9VWpBaLSwrMGv8tneCaYDEzL": {
+    "mint": "9xSSXKi8SJ9oDPdHNfci9VWpBaLSwrMGv8tneCaYDEzL",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:24:44.656Z"
+  },
+  "6RboZ92N6i8egzj5iUgkXCgL2s84wdXCZynK5neZscPG": {
+    "mint": "6RboZ92N6i8egzj5iUgkXCgL2s84wdXCZynK5neZscPG",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:25:29.316Z"
+  },
+  "9oDndFiC7RW42vZcmSzacTKMWE9kgeqnzwXDGLSkpump": {
+    "mint": "9oDndFiC7RW42vZcmSzacTKMWE9kgeqnzwXDGLSkpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:25:30.962Z"
+  },
+  "G6zCBTS6z6JXDpibsLp5VjB3JqFASJCNuDHtKs1LgCtg": {
+    "mint": "G6zCBTS6z6JXDpibsLp5VjB3JqFASJCNuDHtKs1LgCtg",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:25:37.593Z"
+  },
+  "39nuVgw8RCVC8PgGuuuaa8WoAERA61cTw85oUvBLT2va": {
+    "mint": "39nuVgw8RCVC8PgGuuuaa8WoAERA61cTw85oUvBLT2va",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:25:53.004Z"
+  },
+  "6CpaXQC5SfiNA2NZm69cX9stdR1uQqQZokGRfkCCFgan": {
+    "mint": "6CpaXQC5SfiNA2NZm69cX9stdR1uQqQZokGRfkCCFgan",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:26:34.738Z"
+  },
+  "2JjmRdQ71UzAUkTCGsFXNEBdqYBAbh9LMzSb8eHnzYJT": {
+    "mint": "2JjmRdQ71UzAUkTCGsFXNEBdqYBAbh9LMzSb8eHnzYJT",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:27:30.143Z"
+  },
+  "motN8Tg6xBp7ZnHuqdBPxqCBhQTjzKrWaauqb8pBizt": {
+    "mint": "motN8Tg6xBp7ZnHuqdBPxqCBhQTjzKrWaauqb8pBizt",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:28:09.939Z"
+  },
+  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:28:21.974Z"
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:28:27.112Z"
+  },
+  "EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump": {
+    "mint": "EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:29:14.397Z"
+  },
+  "6nQCcuXypcAjncXK7gzvJcdwvqitgJRdG3k1no4Jpump": {
+    "mint": "6nQCcuXypcAjncXK7gzvJcdwvqitgJRdG3k1no4Jpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:29:42.421Z"
+  },
+  "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump": {
+    "mint": "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:30:01.313Z"
+  },
+  "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu": {
+    "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:32:32.935Z"
+  },
+  "2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump": {
+    "mint": "2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:32:35.645Z"
+  },
+  "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump": {
+    "mint": "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:33:19.499Z"
+  },
+  "BEBVfXZ8uCxRBuunEbW9wcq9r7W9ySNo14oJBJkDgpZx": {
+    "mint": "BEBVfXZ8uCxRBuunEbW9wcq9r7W9ySNo14oJBJkDgpZx",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:33:52.298Z"
+  },
+  "3b7WvfRxRaoMuq4j6JWJzrL5mym3Km3QzfX5dqCopump": {
+    "mint": "3b7WvfRxRaoMuq4j6JWJzrL5mym3Km3QzfX5dqCopump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:33:57.288Z"
+  },
+  "AMXPNND6yu4Le6dWPT8hynws6skwK139GuJ7HKMAFy9m": {
+    "mint": "AMXPNND6yu4Le6dWPT8hynws6skwK139GuJ7HKMAFy9m",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:34:04.143Z"
+  },
+  "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": {
+    "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:37:42.224Z"
+  },
+  "9scVbbC7HUwXaBmo8bnYfm2Pa5oouZpjy2NvrvwLpump": {
+    "mint": "9scVbbC7HUwXaBmo8bnYfm2Pa5oouZpjy2NvrvwLpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:37:56.248Z"
+  },
+  "B1C2s7ptNJCk3rNT4NiNvSv43xqfsbtkSnZdQK5x2WTE": {
+    "mint": "B1C2s7ptNJCk3rNT4NiNvSv43xqfsbtkSnZdQK5x2WTE",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:38:19.328Z"
+  },
+  "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
+    "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:38:58.867Z"
+  },
+  "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump": {
+    "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:39:35.774Z"
+  },
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "decimals": 5,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:40:10.325Z"
+  },
+  "EC8MZm4rSVzGWKYHGnm4hAqbxr9UxHFAzdm9hN3JncNs": {
+    "mint": "EC8MZm4rSVzGWKYHGnm4hAqbxr9UxHFAzdm9hN3JncNs",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:41:26.214Z"
+  },
+  "3cemrLWv6XqQ4Vdfcd7PaLagoNy3PTgzMZAL9JuEpump": {
+    "mint": "3cemrLWv6XqQ4Vdfcd7PaLagoNy3PTgzMZAL9JuEpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:41:29.447Z"
+  },
+  "6jJ1qw91jVACj2wrM53bhDeHPG5Z6JwXw856jepXpump": {
+    "mint": "6jJ1qw91jVACj2wrM53bhDeHPG5Z6JwXw856jepXpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:42:08.456Z"
+  },
+  "CYPHuMmCL1GxJWa2tsPhLKykC7GrHJTCHwbXD4g5uawK": {
+    "mint": "CYPHuMmCL1GxJWa2tsPhLKykC7GrHJTCHwbXD4g5uawK",
+    "decimals": 6,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:42:41.045Z"
+  },
+  "NvsnvZhnQv2ZwH71Xyfp2uCteUkr9yTKw7zD8AhMETR": {
+    "mint": "NvsnvZhnQv2ZwH71Xyfp2uCteUkr9yTKw7zD8AhMETR",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:46:22.544Z"
+  },
+  "FsFqQGxCNd7dbFuimCW4hMiFRdvvM8PoLyp4WZrxAUnN": {
+    "mint": "FsFqQGxCNd7dbFuimCW4hMiFRdvvM8PoLyp4WZrxAUnN",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:46:40.518Z"
+  },
+  "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump": {
+    "mint": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:46:42.982Z"
+  },
+  "AhAyhcsT3GbUPB7FzjxVFCKnNjDh4EWhpyson1mzpump": {
+    "mint": "AhAyhcsT3GbUPB7FzjxVFCKnNjDh4EWhpyson1mzpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:47:53.432Z"
+  },
+  "B89Hd5Juz7JP2dxCZXFJWk4tMTcbw7feDhuWGb3kq5qE": {
+    "mint": "B89Hd5Juz7JP2dxCZXFJWk4tMTcbw7feDhuWGb3kq5qE",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:50:31.199Z"
+  },
+  "FS8ZSohYyG5tNm1ZAHzpvRgK2tJsCLSCDYX4xigNpump": {
+    "mint": "FS8ZSohYyG5tNm1ZAHzpvRgK2tJsCLSCDYX4xigNpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:50:52.381Z"
+  },
+  "2K1dVYVn15esCaCy9BHSURUDJFzsn3zb6uM5WKp6pump": {
+    "mint": "2K1dVYVn15esCaCy9BHSURUDJFzsn3zb6uM5WKp6pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:51:51.081Z"
+  },
+  "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc": {
+    "mint": "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:52:49.321Z"
+  },
+  "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump": {
+    "mint": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:53:50.340Z"
+  },
+  "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4": {
+    "mint": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T14:54:39.860Z"
+  },
+  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": {
+    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:54:42.628Z"
+  },
+  "GKg5RfhuCVprXSyESwpNznuzrWD5mCmjeg1eb1LejyZP": {
+    "mint": "GKg5RfhuCVprXSyESwpNznuzrWD5mCmjeg1eb1LejyZP",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:56:03.350Z"
+  },
+  "2cb9iRRLVnZTtsN2dUAL2BGinekURyrfncbSzWTbfMiD": {
+    "mint": "2cb9iRRLVnZTtsN2dUAL2BGinekURyrfncbSzWTbfMiD",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:56:44.260Z"
+  },
+  "GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6": {
+    "mint": "GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T14:56:59.797Z"
+  },
+  "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:00:08.760Z"
+  },
+  "Gt9brNVXP7gdGtUqZLcJAhbZTjLEcKrA53F18fRSEeAp": {
+    "mint": "Gt9brNVXP7gdGtUqZLcJAhbZTjLEcKrA53F18fRSEeAp",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:00:14.517Z"
+  },
+  "D7MyAD7k3AqJpg4uxjUcmL51EDHrEsJxkjUynsxcpump": {
+    "mint": "D7MyAD7k3AqJpg4uxjUcmL51EDHrEsJxkjUynsxcpump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:00:40.063Z"
+  },
+  "B41wDynVRaPDrQjTMCospcAdd4mUkx9i7Btgacppump": {
+    "mint": "B41wDynVRaPDrQjTMCospcAdd4mUkx9i7Btgacppump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:00:43.950Z"
+  },
+  "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq": {
+    "mint": "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:01:52.525Z"
+  },
+  "uniHfuPhEQSrtpzXpJZDCSq53yaejKKpNhFUiKoHKHV": {
+    "mint": "uniHfuPhEQSrtpzXpJZDCSq53yaejKKpNhFUiKoHKHV",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T15:02:12.939Z"
+  },
+  "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": {
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:02:21.001Z"
+  },
+  "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": {
+    "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:02:40.679Z"
+  },
+  "ADbQiixeVVED1HzrCfbhcEAUcv7TUv4PW9tZqBme6Ap9": {
+    "mint": "ADbQiixeVVED1HzrCfbhcEAUcv7TUv4PW9tZqBme6Ap9",
+    "decimals": 6,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:03:55.492Z"
+  },
+  "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs": {
+    "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": false,
+    "riskScore": 50,
+    "scannedAt": "2026-11-27T15:05:04.995Z"
+  },
+  "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8": {
+    "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+    "decimals": 8,
+    "mintAuthority": true,
+    "freezeAuthority": true,
+    "riskScore": 100,
+    "scannedAt": "2026-11-27T15:08:09.268Z"
+  },
+  "CcrkR3uRUwuW5imt1Q2mHXcFMsqTckkMDaPiVcaWNTQd": {
+    "mint": "CcrkR3uRUwuW5imt1Q2mHXcFMsqTckkMDaPiVcaWNTQd",
+    "decimals": 9,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "riskScore": 0,
+    "scannedAt": "2026-11-27T15:08:43.132Z"
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "fG3PEbSWp74VTLfz3YsYhwSaGLaT2W23TJP9XCaCDug4": {
+    "totalPnL": 3.027255123898928,
+    "winCount": 4,
+    "lossCount": 3,
+    "trades": [
+      {
+        "token": "ynHJSJpyQiGbU79NxscE6e8PUewfatqVydsVj7DHvRhq",
+        "side": "buy",
+        "price": 0.0009993542843883619,
+        "qty": 45.41504210048949,
+        "pnl": -0.487351864716814,
+        "time": "2026-11-27T05:45:59.513Z",
+        "sig": "DcDiHVCfyDA9WCn92VEGC6L2yNx2BeQ5M9zM9rWNYm35"
+      },
+      {
+        "token": "1EDjA4UYVaDi5QKBecGayP18UvXgXqkmvr1pAeNFgvhb",
+        "side": "sell",
+        "price": 0.008130017228897208,
+        "qty": 5.012862196229728,
+        "pnl": 1.5464568769436338,
+        "time": "2026-11-27T07:07:42.577Z",
+        "sig": "ARVEPaHFBw1LWCWp3JwQGZMRkKNbjDBXMdGvrEQ2UdQR"
+      },
+      {
+        "token": "ko5m91freDbSMh4vxKgMgT5F7ZAFu1hNprj8ax3W9Nfg",
+        "side": "sell",
+        "price": 0.006143273062610242,
+        "qty": 72.11014396324316,
+        "pnl": -0.6852068490130698,
+        "time": "2026-11-27T08:12:39.680Z",
+        "sig": "TTKCn39LR1g7SHSrPs4yQhPp63V3tQCwbTCDc9wfZTew"
+      },
+      {
+        "token": "FEvSz7mHnwzFr9a42Vp9fQayPquSQieX3rmXG8wtnJ9x",
+        "side": "buy",
+        "price": 0.005431382264491295,
+        "qty": 81.1946634959692,
+        "pnl": 0.6327042711145134,
+        "time": "2026-11-26T14:39:08.551Z",
+        "sig": "ihroZKiqxe5sRwoPWDgaEByq512s25sV2BeKxYfogzyS"
+      },
+      {
+        "token": "qr8r7B3QfBbdYaczdLG8UjsnnGFRemkZNP2sjNDdqteu",
+        "side": "sell",
+        "price": 0.007717221229062871,
+        "qty": 70.3432386911391,
+        "pnl": 0.868592381122989,
+        "time": "2026-11-27T12:38:09.512Z",
+        "sig": "CMPjknTdUy5B5dDNK1DKGzQroDeneK2h8dmz82Ya2a5w"
+      },
+      {
+        "token": "qWPq1Wwyc9KnPpxWbEHRQzeRwWCDFZAAszU2ayzzTdV3",
+        "side": "buy",
+        "price": 0.0004817578197041439,
+        "qty": 91.27692827064445,
+        "pnl": 1.9351751246542372,
+        "time": "2026-11-27T02:06:00.668Z",
+        "sig": "zw4JtJ1AN27HG7ttbYjLoRz1xjGWJT8awvrLy2gDP3Et"
+      },
+      {
+        "token": "AVH4YBQABhbRs4kvAHFY6dQC3Jn1GX4z4Fag6c1ZnQJz",
+        "side": "buy",
+        "price": 0.0006237212938963599,
+        "qty": 64.44612166992185,
+        "pnl": -0.7831148162065616,
+        "time": "2026-11-27T13:40:08.321Z",
+        "sig": "EhLVFkjNseiou9ziR3wTN3hxnpY54qNeCrq5Y3Ldc3c3"
+      }
+    ],
+    "openPositions": {}
+  },
+  "h36ycAeDpw7mkGGCoSp9nDCEtBkT9PkiRtu7KQnmGSCy": {
+    "totalPnL": 0.9916573969226268,
+    "winCount": 3,
+    "lossCount": 4,
+    "trades": [
+      {
+        "token": "kSn3BeXxsP5B8ERLGPE1CZZ3tg3kSySbWUfA2jJWxHuG",
+        "side": "sell",
+        "price": 0.0013929059197004933,
+        "qty": 36.57830100682887,
+        "pnl": 0.7497112520684341,
+        "time": "2026-11-26T18:01:27.502Z",
+        "sig": "18bdESjSXeNHXELx29cB3EqHs46eu2AheoNnEUovWMe4"
+      },
+      {
+        "token": "nb8aE4sXB6fdBiq8UrFxwiMHTRKvR7pNYuhLApcqr3du",
+        "side": "sell",
+        "price": 0.003100719382432272,
+        "qty": 91.62503235047065,
+        "pnl": -0.00356661842549566,
+        "time": "2026-11-27T08:04:11.723Z",
+        "sig": "wqPSv4cbyhN8UoUCLME6FSJjJ4N8cnumRSvMXi893uQX"
+      },
+      {
+        "token": "H9q3UiSJvkW69CzZxDijM93Z1C2qaJfjAseAFx1S9GLF",
+        "side": "buy",
+        "price": 0.00033859044186763774,
+        "qty": 60.42215659820119,
+        "pnl": -0.5341912938052403,
+        "time": "2026-11-26T23:34:32.735Z",
+        "sig": "pyxGXf1PADFgzayHE6sXUDLP73pgotKzHw7mjiWsRYjS"
+      },
+      {
+        "token": "EYi3zoNQd4WDvwAZU2Zs96SFvojtsKfzLn42Gtg9V72w",
+        "side": "buy",
+        "price": 0.004766208707198113,
+        "qty": 77.05009965248615,
+        "pnl": -0.8811458120030916,
+        "time": "2026-11-26T19:48:33.553Z",
+        "sig": "TMpwom4nx5QRLfk1dh1wyRxxwxKeRD9QaHH1yuYcAsct"
+      },
+      {
+        "token": "sPWrgoLiy52KS48EUa35i99CZzuJvLK92Pw1nQMdNnWH",
+        "side": "buy",
+        "price": 0.004509260548722549,
+        "qty": 14.104882880166315,
+        "pnl": 1.0860992462553047,
+        "time": "2026-11-26T15:41:49.446Z",
+        "sig": "A92LZVhmUVK9p76UYZuFNknXiZw2iRzoNiHqtRNy9tuB"
+      },
+      {
+        "token": "mb3JwRNYKxngG4fFW5hmtEbRPGEEXFJPcuAGHpvHBKXw",
+        "side": "buy",
+        "price": 0.006063069134978033,
+        "qty": 66.19773346676267,
+        "pnl": 1.0127586671528315,
+        "time": "2026-11-27T03:34:51.793Z",
+        "sig": "rTJdfzH7e8DBBPBMzVg9Tyhv3PH68eBox7arx2tFwTXL"
+      },
+      {
+        "token": "HGEhbu56RmVMS85xcQ7hhnfcywLoTUJiiMSQDi6rFtVd",
+        "side": "sell",
+        "price": 0.002711564472456155,
+        "qty": 37.801729343704906,
+        "pnl": -0.438008044320116,
+        "time": "2026-11-26T15:18:05.374Z",
+        "sig": "xn5ZaDaGLbxGmGa32CQwFVH6dPtbLiVuf9ZaQm4Ge8DN"
+      }
+    ],
+    "openPositions": {}
+  },
+  "7WSLobMSHxX2EuFWuNNNyTdTrYrURooFPYz6D8dK4vr4": {
+    "totalPnL": 3.3626806777575937,
+    "winCount": 4,
+    "lossCount": 3,
+    "trades": [
+      {
+        "token": "XvLHDBq8aHDKD3QHNYQEAUmEoWRKiyodnoUUCHWBSbJN",
+        "side": "buy",
+        "price": 0.004600690910392942,
+        "qty": 1.2980683278744132,
+        "pnl": 1.887087869546719,
+        "time": "2026-11-27T08:21:26.126Z",
+        "sig": "ErE4WFbsYz1CkBoEdHeTBVRJPFY9wRvzwHuh4Wc4aj6R"
+      },
+      {
+        "token": "G4sywqeoLnD6wSxiJjpvC82HMhYxGgQK2yW6bspn1yX8",
+        "side": "buy",
+        "price": 0.006433709817612244,
+        "qty": 15.369716287661506,
+        "pnl": 1.348401922012559,
+        "time": "2026-11-27T06:43:49.678Z",
+        "sig": "tVuUgaLSR88H1Ls5hhWWLMob2ebBe2fhkZcs2Ec89K5p"
+      },
+      {
+        "token": "gx1vAHKTZ16wCoNXCQ1jQ4XVzwTYc4DbvUq6p4waX353",
+        "side": "sell",
+        "price": 0.0029335125650602413,
+        "qty": 75.95185640615772,
+        "pnl": 0.7452404471831076,
+        "time": "2026-11-26T18:00:06.486Z",
+        "sig": "eBir6t5py4aBnvKLbMtp5QG8MAGXYDbSwpnx1xbffDsh"
+      },
+      {
+        "token": "77XCADSYSJK3p6G7FTAoYXY6A1J6QdNpnKhDagCu1BWB",
+        "side": "buy",
+        "price": 0.0014152437437265242,
+        "qty": 58.59054639898167,
+        "pnl": -0.7127880853981803,
+        "time": "2026-11-26T23:33:55.801Z",
+        "sig": "isDATGGjGUdn9E51M7mCmcnviNTkq71ATnhXu6mcyqL1"
+      },
+      {
+        "token": "ggjVrSZ2FcsiLcWB3xUjkPLuQDBqFUTamWavyAu17E5M",
+        "side": "buy",
+        "price": 0.005320236891940058,
+        "qty": 74.25152184280344,
+        "pnl": -0.2907773287804215,
+        "time": "2026-11-27T10:52:44.474Z",
+        "sig": "1LiB5gvR9TRKJeR9Y3kN4Vk1uH6DzfqL9hkGcmF8TbkP"
+      },
+      {
+        "token": "XhUpD67Z955Gz381mf3wS4GDKFPGv2BArbxXVKKdQDLG",
+        "side": "buy",
+        "price": 0.006757554561589399,
+        "qty": 72.70473087666655,
+        "pnl": 1.0333290276915452,
+        "time": "2026-11-27T11:51:57.721Z",
+        "sig": "mhDbA8cyfSg2kPbzt7EH4jeKZJhRbWcoU4uXj6pf8Frk"
+      },
+      {
+        "token": "jhaScvbFbSbMA9zMRAwWodgBQGutFUFGHMhwdpM7wuPb",
+        "side": "buy",
+        "price": 0.0069906217169825036,
+        "qty": 53.754113758263586,
+        "pnl": -0.6478131744977351,
+        "time": "2026-11-26T20:02:51.529Z",
+        "sig": "XnNpXCQSqLeHdoh7QgsTNa3X9YssonKq5iBMapUY9B6K"
+      }
+    ],
+    "openPositions": {}
+  },
+  "vQzHbYRiYBPYaLedMN4GRscdMJW1z9QkwzaH6C4NftUq": {
+    "totalPnL": 4.793020561448102,
+    "winCount": 6,
+    "lossCount": 2,
+    "trades": [
+      {
+        "token": "EvUnoDbkiJ51xV8aUkPTvCnpmtfXUnAqCUSGXfsMLNCV",
+        "side": "sell",
+        "price": 0.004569502771999698,
+        "qty": 12.13077154679536,
+        "pnl": 0.878243197596426,
+        "time": "2026-11-26T18:07:37.290Z",
+        "sig": "5wL7RFGWQDVQ5e1Sizrex5Mu23KgzFT8ffyHuSsAftr5"
+      },
+      {
+        "token": "my18WmDgCLeGSzvCoknjkHTkF7maLnqGCwUB58JPc9P2",
+        "side": "sell",
+        "price": 0.009179149377218521,
+        "qty": 78.59240426665268,
+        "pnl": -0.33262609816163413,
+        "time": "2026-11-27T12:55:33.877Z",
+        "sig": "FDn2GBGZSbKEbspkaRRU4Qhc18JCvqur9MRwE2N7RRN6"
+      },
+      {
+        "token": "cnBQSnUreuwVAacwS24TGGT1TNBvupCGEdtkH95pZB98",
+        "side": "buy",
+        "price": 0.0020118723683240558,
+        "qty": 72.598281371219,
+        "pnl": 0.07260467084161237,
+        "time": "2026-11-26T21:45:50.862Z",
+        "sig": "2A1bJty87YLLcPH6oHXQY3hYaEsaLoo6quhYWJJjAfVK"
+      },
+      {
+        "token": "PWEQLE4mZcnf3L2caSZj5yxaNke6Dksd6CxGPfVg5uo7",
+        "side": "buy",
+        "price": 0.0029768936286241666,
+        "qty": 61.37494933471048,
+        "pnl": 1.8377885256661508,
+        "time": "2026-11-27T01:51:27.447Z",
+        "sig": "RPzJjhCwxyDarVyeE9cJYDbz8JvYYHBTzpLSWExw1aat"
+      },
+      {
+        "token": "8HJwdLhgf7LUkBo5qxMc6VCaNZfU5apdDAdpLwjuKoT4",
+        "side": "sell",
+        "price": 0.00016645494832007057,
+        "qty": 14.995926704020546,
+        "pnl": 0.20491808336143746,
+        "time": "2026-11-27T13:34:22.484Z",
+        "sig": "9STMb8RFv4u5zesdnXqzBZQM4vefs127yNco5j5FY7rx"
+      },
+      {
+        "token": "8VD2HeWdcfDB18FbUQzLDXScyFfXTvPFWumfU55yCzLG",
+        "side": "buy",
+        "price": 0.009374842006572582,
+        "qty": 69.09679642761004,
+        "pnl": -0.09189950048838935,
+        "time": "2026-11-26T22:51:18.074Z",
+        "sig": "XXDnrVGL9fZNUCHCVS86tddFxxN33o1Q6136XB7iE8Gh"
+      },
+      {
+        "token": "9AkqpQWB7zoGS3GqcN5tQEytmWraBbs6B7cyXaUezG1C",
+        "side": "buy",
+        "price": 0.007734915274902479,
+        "qty": 56.55969171994125,
+        "pnl": 1.2713744321542502,
+        "time": "2026-11-27T02:30:32.305Z",
+        "sig": "bCagAtWdwkPuj59nRicwzqdXdKUnKuBKoU7CeYzsg1T1"
+      },
+      {
+        "token": "9Mtvhvc2mbcgA5mrtdXTbhZ5jzEeck1BV4aFAnFrzsrQ",
+        "side": "buy",
+        "price": 0.0036173310725425966,
+        "qty": 87.67772239959557,
+        "pnl": 0.9526172504782491,
+        "time": "2026-11-27T03:57:31.956Z",
+        "sig": "ttZuHvdrPhn2pbFrts2jZDGdhb84KH71hAX9smiqdgZB"
+      }
+    ],
+    "openPositions": {}
+  },
+  "BBxFDV8HU9kH4KXNxwfDTD4GogP2ECZcYREcZLDv4jzU": {
+    "totalPnL": 5.428038351292617,
+    "winCount": 7,
+    "lossCount": 2,
+    "trades": [
+      {
+        "token": "aZW2dLcaXn8b6YeU1KzRtbTVWfGhyz5SZyNYrzwcXqox",
+        "side": "sell",
+        "price": 0.008047568195638215,
+        "qty": 80.3752692055403,
+        "pnl": 1.2288412105601099,
+        "time": "2026-11-26T23:48:41.844Z",
+        "sig": "NJa8dPA6rudZzUAhYToGzSvvHYH2FmRHMF5CL3E2mLfi"
+      },
+      {
+        "token": "BGAVfTtudgpvcnZoMogCPwfhwqAk9QffTR4w6RckuC48",
+        "side": "sell",
+        "price": 0.0033782438443648722,
+        "qty": 43.315740149300076,
+        "pnl": -0.7944946198450527,
+        "time": "2026-11-26T14:13:33.011Z",
+        "sig": "SiN15fNCNE7cvbChHKH5sa3XwJzn1quj6qS783h1DuKh"
+      },
+      {
+        "token": "e7Z5KNkabQepPhx5YgUpD2KGgxPg8UR9JzGa8HE7kSxB",
+        "side": "sell",
+        "price": 0.009036273681687438,
+        "qty": 87.53020574393375,
+        "pnl": 0.4567572306541776,
+        "time": "2026-11-26T14:13:32.858Z",
+        "sig": "p4GNuu4BUjVVi6FDHJkeBDy81d6XBFaXjgPQ5M58k7V5"
+      },
+      {
+        "token": "BeecS1ySsKpqduV1vTMmnXA38p3VXuLmHaFLjf442eoH",
+        "side": "sell",
+        "price": 0.0019912943889842326,
+        "qty": 57.344193310907784,
+        "pnl": 0.98643678875763,
+        "time": "2026-11-26T18:14:04.810Z",
+        "sig": "GmFv9Sf1XWadXwHnF4NrHgo2i7biC5znoQHdrsZ9Ubk8"
+      },
+      {
+        "token": "MNcK5DBepEq58PPwL6py2BrYtYpGnd7suKktkCeMHXFH",
+        "side": "buy",
+        "price": 0.004308499027759553,
+        "qty": 56.51570501950817,
+        "pnl": -0.7435792533966338,
+        "time": "2026-11-27T04:29:43.916Z",
+        "sig": "HNykFVGhiPpqMNpPzfkwW4s75ybhk6xaErWpZez45xjN"
+      },
+      {
+        "token": "9RiyTeYnVv4hfCRpLx1EshU88jGxHasehfatsint8xnq",
+        "side": "sell",
+        "price": 0.0088097831959667,
+        "qty": 11.328771421002449,
+        "pnl": 1.5112308786954993,
+        "time": "2026-11-27T00:36:06.955Z",
+        "sig": "LmYKcvAk8vBVk5gshC9T7SKasMme9ntiWm8htKey2hAx"
+      },
+      {
+        "token": "X3naJgZH6ZQrxq1vUr5JE2BavHmjXb1WG1PrniP9fzCF",
+        "side": "sell",
+        "price": 0.0049257307299217104,
+        "qty": 96.23365683529997,
+        "pnl": 0.08574937899544599,
+        "time": "2026-11-27T09:18:45.429Z",
+        "sig": "pGw2AfbUpgA6ffnWavPP4KsLiUhsosTmvrfMKmbcskLR"
+      },
+      {
+        "token": "xXEUNsZ73MuhC1XbSojYMzezsyaeM72JMMM2HWCtrLAG",
+        "side": "sell",
+        "price": 0.004133602867661269,
+        "qty": 79.37825781999794,
+        "pnl": 1.9976915340602228,
+        "time": "2026-11-26T20:02:31.440Z",
+        "sig": "i2YgcDUJSKvBZy7cRDV9hv839s1gxmK75593JAMz36QZ"
+      },
+      {
+        "token": "5J5goFawBA7uA3bK8b9NGNDnHQguFqKqYUJTydiCFcYQ",
+        "side": "sell",
+        "price": 0.006706782557559548,
+        "qty": 30.74649317910825,
+        "pnl": 0.6994052028112181,
+        "time": "2026-11-26T23:30:20.087Z",
+        "sig": "NKcYpdunfZdnANTtXCLvUv2stTNcCYyoT2JRbBjxbnGc"
+      }
+    ],
+    "openPositions": {}
+  }
+}
