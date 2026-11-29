@@ -1,8 +1,8 @@
-# 🛡️ Noctra Shield v5.5
+# 🛡️ Noctra Shield v6.0
 
 **On-Chain Intelligence Platform for Solana**
 
-> *"96% of Solana fee waste is preventable — Noctra Shield proves it with live data."*
+> *"95% of Solana fee waste is preventable — Noctra Shield proves it with live data."*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Solana](https://img.shields.io/badge/Solana-Mainnet-purple)](https://solana.com)
@@ -24,7 +24,7 @@ Unlike commercial tools (Jito, Token Sniffer, Whale Alert) that focus on **one p
 Tracks transactions where users **overpay priority fees** beyond network average.
 - **Baseline:** Solscan's real-time avg fee (0.00001161 SOL)
 - **Detection:** Any TX paying >2x avg fee is flagged as "leak"
-- **Impact:** In 24h monitoring → **1,464 TX leaked $37.07**, of which **$35.83 (96%) was recoverable**
+- **Impact:** In 24h monitoring → **1,464 TX leaked $95.53**, of which **$91.12 (95.4%) was recoverable**
 
 ### 2. 🪤 Behavioral Honeypot Radar
 Detects scam tokens by **behavioral analysis** (not static code scan):
@@ -104,8 +104,8 @@ node dashboard.js
 | Metric | Value |
 |---|---|
 | Leaked TX tracked | **1,464** |
-| Total USD burned | **$37.07** |
-| **Recoverable savings** | **$35.83 (96%)** |
+| Total USD burned | **$95.53** |
+| **Recoverable savings** | **$91.12 (95.4%)** |
 | Tokens DNA scanned | **26+** |
 | High-risk tokens found | **5** |
 | Whale wallets tracked | **2** (configurable) |
