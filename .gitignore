@@ -19,3 +19,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 index.html
+blacklist.json
+analyze.js
+demo.md

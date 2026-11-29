@@ -4,16 +4,17 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noctra Shield v5.5</title>
 <link rel="stylesheet" href="/style.css?v=5.5">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
 <body>
 <nav>
-  <div class="logo">🛡️ NOCTRA SHIELD</div>
+  <div class="logo"><i data-lucide="shield" style="width:20px;height:20px"></i> NOCTRA SHIELD</div>
   <div class="live-dot" title="Live data"></div>
   <div class="search"><input id="q" placeholder="Cari wallet / signature..."></div>
   <div class="nav-btns">
-    <button class="btn" id="themeBtn">🌙</button>
+    <button class="btn" id="themeBtn"><i data-lucide="moon" style="width:16px;height:16px"></i></button>
     <button class="btn" id="langBtn">ID</button>
-    <button class="btn" id="demoBtn">✨ Demo</button>
+    <button class="btn" id="demoBtn"><i data-lucide="sparkles" style="width:14px;height:14px"></i> Demo</button>
     <button class="btn" id="exportBtn">📥 CSV</button>
   </div>
 </nav>
@@ -22,7 +23,7 @@
   <div class="card c-green" style="margin-bottom:14px">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
       <div>
-        <div class="label" style="font-size:11px;color:var(--muted);text-transform:uppercase">💰 POTENTIAL SAVINGS</div>
+        <div class="label" style="font-size:11px;color:var(--muted);text-transform:uppercase"><i data-lucide="piggy-bank" style="width:18px;height:18px"></i> POTENTIAL SAVINGS</div>
         <div class="value" id="savingsUsd" style="font-size:28px;margin-top:4px">$0</div>
         <div class="sub" id="savingsDetail">Uang yang bisa diselamatkan</div>
       </div>
@@ -31,6 +32,21 @@
         <div id="avgPaidVal" style="font-weight:700">-</div>
         <div style="font-size:11px;color:var(--muted);margin-top:6px">Avg Fee Should Be</div>
         <div id="avgShouldVal" style="font-weight:700;color:var(--success)">-</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="card c-red" style="margin-bottom:14px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <div class="label" style="font-size:11px;color:var(--muted);text-transform:uppercase"><i data-lucide="shield-alert" style="width:18px;height:18px"></i> AUTONOMOUS THREAT RESPONSE</div>
+        <div class="value" id="bannedCount" style="font-size:28px;margin-top:4px;color:var(--danger)">0</div>
+        <div class="sub">Tokens auto-banned by AI</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-size:11px;color:var(--muted)">MEV Attacks Detected</div>
+        <div id="mevCount" style="font-weight:700;color:var(--warn)">0</div>
       </div>
     </div>
   </div>
@@ -67,7 +83,7 @@
 
   <h2>🧬 <span id="hD">Token DNA Scanner</span></h2>
   <div class="filters" style="margin-top:0">
-    <div class="fg">🔍 Scan Token: <input type="text" id="dnaInput" placeholder="Masukkan Mint Address..." style="width:250px"></div>
+    <div class="fg"><i data-lucide="search" style="width:16px;height:16px"></i> Scan Token: <input type="text" id="dnaInput" placeholder="Masukkan Mint Address..." style="width:250px"></div>
     <button class="btn" id="dnaBtn" style="margin-left:10px">🧬 Scan Now</button>
   </div>
   <div class="lb" id="dnaResults" style="margin-top:14px"></div>
@@ -95,11 +111,13 @@
   </div>
 
 <footer>
+  <div id="lastUpdate" style="font-size:11px;color:var(--success);margin-bottom:6px">🟢 Last sync: -</div>
   <div>🟢 Noctra Shield v5.5 · Live Data · Solana Mainnet</div>
   <div class="sec-note" id="secNote">🔒 Semua link terverifikasi ke Solscan.io resmi. Noctra TIDAK PERNAH meminta seed phrase / private key.</div>
 </footer>
 <div class="toast-c" id="tc"></div>
 <script src="/chart.min.js"></script>
 <script src="/app.js?v=5.5"></script>
-<script src="/fix-chart.js?v=5.5"></script></body>
+<script src="/fix-chart.js?v=5.5"></script><script>lucide.createIcons();</script>
+</body>
 </html>

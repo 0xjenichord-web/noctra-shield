@@ -49,3 +49,34 @@ footer{text-align:center;padding:18px;color:var(--muted);font-size:12px;border-t
 mark{background:var(--warn);color:#000;padding:0 2px;border-radius:3px}
 @media(max-width:640px){.logo{font-size:14px}.btn{padding:5px 8px;font-size:11px}}
 @media print{nav,.filters,.toast-c{display:none!important}body{background:#fff;color:#000}}
+
+@keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.6)}50%{box-shadow:0 0 0 8px rgba(16,185,129,0)}}
+.live-dot{animation:livePulse 1.5s infinite!important}
+.card .value{transition:all .3s ease}
+
+/* Lucide Icons Styling */
+[data-lucide] {
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  vertical-align: middle;
+}
+
+/* Icon di header section */
+h2 [data-lucide] {
+  margin-right: 8px;
+  opacity: 0.9;
+}
+
+/* Icon di badge */
+.badge [data-lucide] {
+  margin-right: 4px;
+}
+
+/* Icon di tombol */
+button [data-lucide],
+.btn [data-lucide] {
+  margin-right: 6px;
+}

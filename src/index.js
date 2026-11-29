@@ -18,7 +18,7 @@ if (!HELIUS_API_KEY || HELIUS_API_KEY === 'your_helius_api_key_here') {
 const WS_URL = `wss://mainnet.helius-rpc.com/?api-key=${HELIUS_API_KEY}`;
 const RPC_URL = `https://mainnet.helius-rpc.com/?api-key=${HELIUS_API_KEY}`;
 const JUPITER_V6 = 'JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4';
-const MAX_LEAKS = 5000;
+const MAX_LEAKS = 10000;
 const ARCHIVE_RETENTION_DAYS = 30; // Hapus arsip > 30 hari
 const SAMPLE_RATE = 8;
 const FETCH_MS = 1200;
@@ -353,6 +353,31 @@ function trackWhaleSell(wallet, tokenSold, qtySold, solReceived, timestamp, sign
   console.log(`🐋 Whale Sell: ${wallet.slice(0,6)}... jual ${qtySold.toFixed(2)} ${tokenSold.slice(0,6)} | PnL: ${pnl > 0 ? '+' : ''}${pnl.toFixed(4)} SOL`);
 }
 
+
+const BLACKLIST_FILE = 'blacklist.json';
+let tokenBlacklist = {};
+if (fs.existsSync(BLACKLIST_FILE)) { try { tokenBlacklist = JSON.parse(fs.readFileSync(BLACKLIST_FILE, 'utf8')); } catch(e){} }
+
+function saveBlacklist() { fs.writeFileSync(BLACKLIST_FILE, JSON.stringify(tokenBlacklist, null, 2)); }
+
+function autonomousThreatResponse(mint, riskScore, reason) {
+  if (riskScore === 100 && !tokenBlacklist[mint]) {
+    tokenBlacklist[mint] = { bannedAt: new Date().toISOString(), reason, riskScore };
+    saveBlacklist();
+    console.log(`🚨 AUTONOMOUS BAN: ${mint.slice(0,6)}... | Reason: ${reason}`);
+    sendTelegramAlert(`🚨 <b>AUTONOMOUS BAN!</b>\n🪤 Token: <code>${mint}</code>\n⚠️ Reason: ${reason}\n🛡️ Added to Noctra Blacklist.`);
+  }
+}
+
+function detectMEV(transaction, targetWallet) {
+  // Simplifikasi: Cek apakah ada known MEV bot di account keys
+  // Known MEV bots (contoh: Jito searcher, dll)
+  const MEV_BOTS = new Set(['MEV_BOT_ADDRESS_PLACEHOLDER']); 
+  const accounts = transaction?.transaction?.message?.accountKeys || [];
+  const accList = Array.isArray(accounts) && typeof accounts[0] === 'object' ? accounts.map(a => a.pubkey) : accounts;
+  return accList.some(acc => MEV_BOTS.has(acc));
+}
+
 function connectShield() {
   console.log('🛡️ Noctra Shield v5.0 (Solscan API + Recalibrated)');
   console.log(`💰 SOL: $${currentSOLPrice.toFixed(2)} | 📊 Avg Fee: ${(avgFeeLamports / 1e9).toFixed(8)} SOL`);
@@ -422,7 +447,10 @@ function connectShield() {
       if (inT && outT) console.log(`💱 ${Math.abs(inT.change).toFixed(2)} ${inT.mint.slice(0,4)} ➡️ ${outT.change.toFixed(2)} ${outT.mint.slice(0,4)}`);
       if (leakedSOL > 0.00001) {
         console.log(`⚠️ Bocor ${leakedSOL.toFixed(8)} SOL ($${leakedUSD.toFixed(4)})`);
-        saveLeakSafely({ timestamp: new Date().toISOString(), signature: logs.signature, user: wallet, leakedSOL, leakedUSD, slot: tx.slot });
+        const isMEV = detectMEV(tx, wallet);
+      const baseFee = 0.000005; // 5000 lamports
+      const priorityFee = Math.max(0, (fee/1e9) - baseFee - leakedSOL);
+      saveLeakSafely({ timestamp: new Date().toISOString(), signature: logs.signature, user: wallet, leakedSOL, leakedUSD, slot: tx.slot, isMEV, isBlacklisted: !!tokenBlacklist[inT?.mint || outT?.mint], feeBreakdown: { base: baseFee, priority: priorityFee, leak: leakedSOL } });
         if (leakedUSD > 0.5) sendTelegramAlert(`⚠️ <b>Wallet bocor!</b> ${leakedSOL.toFixed(8)} SOL ($${leakedUSD.toFixed(4)})\n🔗 solscan.io/tx/${logs.signature}`);
       } else console.log('✅ Fee normal (≤ avg).');
       console.log('----');
@@ -441,7 +469,7 @@ function connectShield() {
       console.log(`🔥 NETWORK LEAK ${wallet.slice(0,6)}... | ${leakedSOL.toFixed(8)} SOL (${leakedUSD.toFixed(4)})`);
       // Scan token jika ada perubahan token
       if (inT && inT.mint) scanTokenDNA(inT.mint);
-      if (outT && outT.mint) scanTokenDNA(outT.mint);
+      if (outT && outT.mint) scanTokenDNA(outT.mint).then(dna => { if (dna && dna.riskScore === 100) autonomousThreatResponse(outT.mint, 100, 'Mint+Freeze Auth Active'); });
     }
   });
 

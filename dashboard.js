@@ -41,9 +41,13 @@ function buildResponse(leaks, query) {
   const lb = Object.entries(wm).map(([u, d]) => ({ user: u, totalUsd: d.t, count: d.c }))
     .sort((a, b) => b.totalUsd - a.totalUsd).slice(0, 5);
   let cum = 0;
+  let cumBase = 0, cumPriority = 0, cumLeak = 0;
   const chart = filtered.map(l => {
     cum += (l.leakedUSD || 0);
-    return { time: new Date(l.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), value: +cum.toFixed(4) };
+    cumBase += (l.feeBreakdown?.base || 0.000005) * 73;
+    cumPriority += (l.feeBreakdown?.priority || 0) * 73;
+    cumLeak += (l.leakedUSD || ((l.feeBreakdown && l.feeBreakdown.leak) || 0) * 73);
+    return { time: new Date(l.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), value: +cum.toFixed(4), base: +cumBase.toFixed(4), priority: +cumPriority.toFixed(4), leak: +cumLeak.toFixed(4) };
   });
   return { leaks: filtered.slice().reverse(), stats: { totalTx: filtered.length, totalUsd: +totalUsd.toFixed(4), totalSol: +totalSol.toFixed(6), avgLeak: +avgLeak.toFixed(4), maxLeak: +maxLeak.toFixed(4) }, leaderboard: lb, chart };
 }
@@ -69,6 +73,17 @@ const server = http.createServer((req, res) => {
     try {
       if (!fs.existsSync('whale_pnl.json')) res.end('{}');
       else res.end(fs.readFileSync('whale_pnl.json', 'utf8'));
+    } catch(e) { res.end('{}'); }
+    return;
+  }
+
+  
+  // API Endpoint: Blacklist & Threats
+  if (url.pathname === '/api/blacklist') {
+    res.setHeader('Content-Type', 'application/json');
+    try {
+      if (!fs.existsSync('blacklist.json')) res.end('{}');
+      else res.end(fs.readFileSync('blacklist.json', 'utf8'));
     } catch(e) { res.end('{}'); }
     return;
   }
