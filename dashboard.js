@@ -1,122 +1,125 @@
-const http = require('http');
-const fs = require('fs');
-const path = require('path');
-
-const PORT = 3000;
-const PUBLIC_DIR = path.join(__dirname, 'public');
-
-const MIME = {
-  '.html': 'text/html; charset=utf-8',
-  '.css': 'text/css; charset=utf-8',
-  '.js': 'application/javascript; charset=utf-8',
-  '.json': 'application/json'
+"use strict";
+var http = require("http");
+var fs = require("fs");
+var path = require("path");
+var ROOT = __dirname;
+var PUB = path.join(ROOT, "public");
+var PORT = Number(process.env.PORT || 3000);
+var MIME = {
+  ".html": "text/html; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".ico": "image/x-icon",
+  ".woff2": "font/woff2",
+  ".map": "application/json"
 };
-
-function loadData() {
+function readJSON(file, fallback) {
   try {
-    if (!fs.existsSync('leaks.json')) return [];
-    const raw = fs.readFileSync('leaks.json', 'utf8');
-    return raw.trim() ? JSON.parse(raw) : [];
-  } catch (e) { return []; }
+    var t = fs.readFileSync(path.join(ROOT, file), "utf8");
+    if (!t || !t.trim()) return fallback;
+    return JSON.parse(t);
+  } catch (e) {
+    return fallback;
+  }
 }
-
-function buildResponse(leaks, query) {
-  let filtered = leaks;
-  if (query) {
-    const q = query.toLowerCase();
-    filtered = leaks.filter(l =>
-      (l.user && l.user.toLowerCase().includes(q)) ||
-      (l.signature && l.signature.toLowerCase().includes(q))
-    );
-  }
-  const totalUsd = filtered.reduce((s, l) => s + (l.leakedUSD || 0), 0);
-  const totalSol = filtered.reduce((s, l) => s + (l.leakedSOL || 0), 0);
-  const avgLeak = filtered.length > 0 ? totalUsd / filtered.length : 0;
-  const maxLeak = filtered.length > 0 ? Math.max(...filtered.map(l => l.leakedUSD || 0)) : 0;
-  const wm = {};
-  filtered.forEach(l => {
-    if (!wm[l.user]) wm[l.user] = { t: 0, c: 0 };
-    wm[l.user].t += (l.leakedUSD || 0); wm[l.user].c++;
-  });
-  const lb = Object.entries(wm).map(([u, d]) => ({ user: u, totalUsd: d.t, count: d.c }))
-    .sort((a, b) => b.totalUsd - a.totalUsd).slice(0, 5);
-  let cum = 0;
-  let cumBase = 0, cumPriority = 0, cumLeak = 0;
-  const chart = filtered.map(l => {
-    cum += (l.leakedUSD || 0);
-    cumBase += (l.feeBreakdown?.base || 0.000005) * 73;
-    cumPriority += (l.feeBreakdown?.priority || 0) * 73;
-    cumLeak += (l.leakedUSD || ((l.feeBreakdown && l.feeBreakdown.leak) || 0) * 73);
-    return { time: new Date(l.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), value: +cum.toFixed(4), base: +cumBase.toFixed(4), priority: +cumPriority.toFixed(4), leak: +cumLeak.toFixed(4) };
-  });
-  return { leaks: filtered.slice().reverse(), stats: { totalTx: filtered.length, totalUsd: +totalUsd.toFixed(4), totalSol: +totalSol.toFixed(6), avgLeak: +avgLeak.toFixed(4), maxLeak: +maxLeak.toFixed(4) }, leaderboard: lb, chart };
+function leakList() {
+  var j = readJSON("leaks.json", []);
+  if (Array.isArray(j)) return j;
+  if (j && Array.isArray(j.leaks)) return j.leaks;
+  if (j && Array.isArray(j.rows)) return j.rows;
+  return [];
 }
-
-const server = http.createServer((req, res) => {
-  const url = new URL(req.url, `http://localhost:${PORT}`);
-  res.setHeader('Access-Control-Allow-Origin', '*');
-
-  // API endpoint
-  if (url.pathname === '/api/data') {
-    const leaks = loadData();
-    const query = url.searchParams.get('q') || '';
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify(buildResponse(leaks, query)));
-    return;
+function sendJSON(res, code, obj) {
+  var body = JSON.stringify(obj);
+  res.writeHead(code, {
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-store",
+    "Access-Control-Allow-Origin": "*"
+  });
+  res.end(body);
+}
+function fileInfo(f) {
+  try {
+    var s = fs.statSync(path.join(ROOT, f));
+    return { exists: true, bytes: s.size, mtime: s.mtimeMs };
+  } catch (e) {
+    return { exists: false, bytes: 0, mtime: 0 };
   }
-
-  
-  
-  // API Endpoint: Whale PnL
-  if (url.pathname === '/api/whale-pnl') {
-    res.setHeader('Content-Type', 'application/json');
-    try {
-      if (!fs.existsSync('whale_pnl.json')) res.end('{}');
-      else res.end(fs.readFileSync('whale_pnl.json', 'utf8'));
-    } catch(e) { res.end('{}'); }
-    return;
+}
+function buildStats(a) {
+  var u = 0, s = 0, mx = 0, wm = {};
+  for (var i = 0; i < a.length; i++) {
+    var l = a[i] || {};
+    var usd = Number(l.leakedUSD || 0);
+    var sol = Number(l.leakedSOL || 0);
+    u += usd; s += sol;
+    if (usd > mx) mx = usd;
+    var w = l.user || "unknown";
+    if (!wm[w]) wm[w] = { user: w, totalUsd: 0, count: 0 };
+    wm[w].totalUsd += usd; wm[w].count++;
   }
-
-  
-  // API Endpoint: Blacklist & Threats
-  if (url.pathname === '/api/blacklist') {
-    res.setHeader('Content-Type', 'application/json');
-    try {
-      if (!fs.existsSync('blacklist.json')) res.end('{}');
-      else res.end(fs.readFileSync('blacklist.json', 'utf8'));
-    } catch(e) { res.end('{}'); }
-    return;
+  var lb = Object.keys(wm).map(function (k) { return wm[k]; })
+    .sort(function (x, y) { return y.totalUsd - x.totalUsd; }).slice(0, 5);
+  return {
+    totalTx: a.length,
+    totalUsd: Math.round(u * 1e4) / 1e4,
+    totalSol: Math.round(s * 1e6) / 1e6,
+    avgLeak: a.length ? Math.round((u / a.length) * 1e4) / 1e4 : 0,
+    maxLeak: Math.round(mx * 1e4) / 1e4
+  };
+}
+var server = http.createServer(function (req, res) {
+  var url = (req.url || "/").split("?")[0];
+  if (url === "/api/data") {
+    var a = leakList();
+    return sendJSON(res, 200, { leaks: a, stats: buildStats(a), chart: [], leaderboard: [], source: "bot-files", at: Date.now() });
   }
-
-  // API Endpoint: Token DNA
-  if (url.pathname === '/api/token-dna') {
-    res.setHeader('Content-Type', 'application/json');
-    try {
-      if (!fs.existsSync('token_dna.json')) res.end('{}');
-      else res.end(fs.readFileSync('token_dna.json', 'utf8'));
-    } catch(e) { res.end('{}'); }
-    return;
+  if (url === "/api/whale-pnl") return sendJSON(res, 200, readJSON("whale_pnl.json", {}));
+  if (url === "/api/token-dna") return sendJSON(res, 200, readJSON("token_dna.json", {}));
+  if (url === "/api/blacklist") return sendJSON(res, 200, readJSON("blacklist.json", {}));
+  if (url === "/api/health") {
+    return sendJSON(res, 200, {
+      ok: true,
+      leaks: leakList().length,
+      files: {
+        "leaks.json": fileInfo("leaks.json"),
+        "whale_pnl.json": fileInfo("whale_pnl.json"),
+        "token_dna.json": fileInfo("token_dna.json"),
+        "blacklist.json": fileInfo("blacklist.json")
+      },
+      at: Date.now()
+    });
   }
-
-  // Static files dari folder public/ (dengan keamanan path traversal)
-  let filePath = path.join(PUBLIC_DIR, url.pathname === '/' ? 'index.html' : url.pathname);
-  filePath = path.resolve(filePath);
-  if (!filePath.startsWith(PUBLIC_DIR)) {
-    res.writeHead(403); res.end('Forbidden'); return;
-  }
-
-  const ext = path.extname(filePath).toLowerCase();
-  const mime = MIME[ext] || 'application/octet-stream';
-
-  fs.readFile(filePath, (err, data) => {
-    if (err) { res.writeHead(404); res.end('Not Found'); return; }
-    res.writeHead(200, { 'Content-Type': mime, 'Cache-Control': 'no-cache' });
-    res.end(data);
+  if (url.indexOf("/api/") === 0) return sendJSON(res, 404, { error: "unknown endpoint" });
+  var rel = url === "/" ? "/index.html" : url;
+  var file = path.normalize(path.join(PUB, rel));
+  if (file.indexOf(PUB) !== 0) { res.writeHead(403); return res.end("forbidden"); }
+  fs.readFile(file, function (err, buf) {
+    if (err) {
+      if (rel !== "/index.html") { res.writeHead(404, { "Content-Type": "text/plain" }); return res.end("not found"); }
+      res.writeHead(500, { "Content-Type": "text/plain" }); return res.end("index missing");
+    }
+    var ext = path.extname(file).toLowerCase();
+    res.writeHead(200, {
+      "Content-Type": MIME[ext] || "application/octet-stream",
+      "Cache-Control": ext === ".html" ? "no-store" : "public, max-age=60",
+      "Access-Control-Allow-Origin": "*"
+    });
+    res.end(buf);
   });
 });
-
-server.listen(PORT, '127.0.0.1', () => {
-  console.log(`\n🚀 Noctra Shield Dashboard v5.5 (Separated)`);
-  console.log(`📁 Struktur: public/{index.html, style.css, app.js}`);
-  console.log(`🌐 http://localhost:${PORT}\n`);
+server.on("error", function (e) {
+  if (e && e.code === "EADDRINUSE") {
+    console.error("PORT " + PORT + " already in use. Stop the old dashboard first: ./noctra.sh stop");
+    process.exit(1);
+  }
+  console.error(e);
+  process.exit(1);
+});
+server.listen(PORT, "0.0.0.0", function () {
+  console.log("Noctra server on http://0.0.0.0:" + PORT + " (api + public)");
 });

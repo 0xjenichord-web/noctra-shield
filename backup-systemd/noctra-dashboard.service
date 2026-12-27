@@ -1,0 +1,15 @@
+[Unit]
+Description=Noctra Shield Dashboard
+After=network.target
+
+[Service]
+Type=simple
+User=jenichord
+WorkingDirectory=/home/jenichord/noctra-shield
+ExecStart=/usr/bin/node dashboard.js
+Restart=always
+RestartSec=10
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

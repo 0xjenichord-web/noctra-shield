@@ -1,0 +1,15 @@
+[Unit]
+Description=Noctra Shield Bot
+After=network.target
+
+[Service]
+Type=simple
+User=jenichord
+WorkingDirectory=/home/jenichord/noctra-shield
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=10
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
